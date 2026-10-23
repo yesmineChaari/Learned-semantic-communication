@@ -1,0 +1,64 @@
+"""
+Turn a results CSV into a figure. Figures are NEVER made by hand: always from a CSV,
+so every figure in the article can be regenerated with one command.
+
+Examples:
+  python plots.py --csv results/cifar_sweep.csv --metric psnr --out figures/psnr_vs_snr.png
+  python plots.py --csv results/cifar_mismatch.csv --metric psnr --group train_snr \
+                  --out figures/mismatch.png
+  python plots.py --log runs/B_cifar_c8_snr10/log.csv --out figures/train.png
+"""
+import argparse
+import os
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import pandas as pd
+
+LABELS = {"psnr": "PSNR (dB)", "ssim": "SSIM", "lpips": "LPIPS (lower is better)",
+          "sem_acc": "Classification agreement (%)", "clip": "CLIP cosine similarity"}
+
+
+def get_args():
+    p = argparse.ArgumentParser()
+    p.add_argument("--csv", nargs="+", help="one or more results CSVs (they are concatenated)")
+    p.add_argument("--metric", default="psnr")
+    p.add_argument("--group", default="run", help="column used to draw one curve per value")
+    p.add_argument("--log", default=None, help="instead: plot a training log.csv")
+    p.add_argument("--title", default=None)
+    p.add_argument("--out", required=True)
+    return p.parse_args()
+
+
+def main():
+    a = get_args()
+    os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
+    fig, ax = plt.subplots(figsize=(6, 4.2))
+
+    if a.log:
+        df = pd.read_csv(a.log)
+        ax.plot(df["epoch"], df["val_psnr_db"], marker="o", ms=3)
+        ax.set_xlabel("Epoch")
+        ax.set_ylabel(f"Validation PSNR (dB) at {df['val_snr_db'].iloc[0]:g} dB SNR")
+    else:
+        df = pd.concat([pd.read_csv(f) for f in a.csv])
+        df = df[df["metric"] == a.metric]
+        for key, g in df.groupby(a.group, sort=False):
+            g = g.sort_values("test_snr")
+            label = f"trained at {key} dB" if a.group == "train_snr" else str(key)
+            ax.plot(g["test_snr"], g["mean"], marker="o", ms=3, label=label)
+        ax.set_xlabel("Test channel SNR (dB)")
+        ax.set_ylabel(LABELS.get(a.metric, a.metric))
+        ax.legend(fontsize=8)
+
+    if a.title:
+        ax.set_title(a.title)
+    ax.grid(alpha=0.3)
+    fig.tight_layout()
+    fig.savefig(a.out, dpi=200)
+    print(f"saved {a.out}")
+
+
+if __name__ == "__main__":
+    main()
