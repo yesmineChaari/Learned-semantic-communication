@@ -10,15 +10,15 @@ We compare three ways of sending images over a noisy wireless channel with the s
 | B | Syntactic DeepJSCC, trained with MSE | **done (this stage)** |
 | C | Semantic DeepJSCC, same network, perceptual + semantic loss | to do |
 
-## Setup
-
-```bash
-pip install -r requirements.txt
-```
-
-A GPU is strongly recommended (Google Colab or Kaggle, T4 is enough).
-
 ## Project layout
+
+Each Colab stage has its own self-contained folder in `colab_runs/`, holding its notebook and the exact code it ran. A folder is never modified after its runs are done: when the next stage needs code changes, it starts from a copy in a new folder. This keeps the code behind every result available as is.
+
+| Folder | Runs | Status |
+|---|---|---|
+| `colab_runs/stage1_B_cifar/` | System B on CIFAR-10: runs 1 to 5, mismatch and bandwidth sweeps | done |
+
+Inside a stage folder:
 
 ```
 semcom/channel.py   power normalization, AWGN channel, Rayleigh fading (extension)
@@ -29,8 +29,20 @@ check_channel.py    sanity check of the channel
 train.py            training (writes runs/<name>/)
 eval_sweep.py       evaluation over a range of SNRs (writes a CSV)
 plots.py            figures from CSVs
-notebooks/01_stage1_B_cifar.ipynb   stage 1 on Google Colab
+requirements.txt    libraries
+01_stage1_B_cifar.ipynb   the Colab notebook of this stage
 ```
+
+## Setup
+
+All commands are run from inside a stage folder, for example:
+
+```bash
+cd colab_runs/stage1_B_cifar
+pip install -r requirements.txt
+```
+
+A GPU is strongly recommended (Google Colab or Kaggle, T4 is enough).
 
 ## Conventions
 
@@ -42,7 +54,7 @@ notebooks/01_stage1_B_cifar.ipynb   stage 1 on Google Colab
 
 ## Running on Google Colab
 
-1. Open `notebooks/01_stage1_B_cifar.ipynb` in Colab and select a T4 GPU (Runtime > Change runtime type).
+1. Open the stage notebook (for example `colab_runs/stage1_B_cifar/01_stage1_B_cifar.ipynb`) in Colab and select a T4 GPU (Runtime > Change runtime type).
 2. Add a Colab secret named `GH_TOKEN`: a fine-grained GitHub token with read-only access to this repo, with notebook access turned on.
 3. Run all.
 
@@ -72,7 +84,11 @@ Each run folder holds:
 
 ## Reproducing the results
 
+Stage 1 (system B, CIFAR-10):
+
 ```bash
+cd colab_runs/stage1_B_cifar
+
 # 1. channel sanity check: measured SNR must match target SNR
 python check_channel.py
 
