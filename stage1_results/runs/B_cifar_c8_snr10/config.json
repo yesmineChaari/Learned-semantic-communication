@@ -1,0 +1,20 @@
+{
+  "name": "B_cifar_c8_snr10",
+  "out_root": "/content/drive/MyDrive/semcom_outputs",
+  "dataset": "cifar10",
+  "data_root": null,
+  "c": 8,
+  "channel": "awgn",
+  "snr": 10.0,
+  "snr_min": null,
+  "snr_max": null,
+  "loss": "mse",
+  "epochs": 30,
+  "batch": 64,
+  "lr": 0.001,
+  "subset": null,
+  "seed": 42,
+  "workers": 2,
+  "resume": true,
+  "system": "B"
+}

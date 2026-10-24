@@ -18,6 +18,8 @@ Each Colab stage has its own self-contained folder in `colab_runs/`, holding its
 |---|---|---|
 | `colab_runs/stage1_B_cifar/` | System B on CIFAR-10: runs 1 to 5, mismatch and bandwidth sweeps | done |
 
+The outputs of each stage, as produced on Colab, are in `stage<N>_results/` at the root: training logs and configs (`runs/`), result CSVs (`results/`) and figures (`figures/`). Checkpoints and datasets are not in the repository.
+
 Inside a stage folder:
 
 ```

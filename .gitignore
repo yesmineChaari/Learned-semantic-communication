@@ -2,7 +2,13 @@ data/
 runs/
 results/
 figures/
-*.pt
 __pycache__/
 .venv/
+
+# results copied from Colab (stage1_results/, stage2_results/, ...) are kept in git
+!/stage*_results/**
+
+# never commit checkpoints, archives or datasets, even inside a results folder
+*.pt
 *.zip
+/stage*_results/**/data/
