@@ -24,10 +24,12 @@ A GPU is strongly recommended (Google Colab or Kaggle, T4 is enough).
 semcom/channel.py   power normalization, AWGN channel, Rayleigh fading (extension)
 semcom/models.py    DeepJSCC encoder / decoder
 semcom/metrics.py   PSNR, SSIM (one value per image)
+semcom/paths.py     output path helpers (runs/, results/, figures/, data/ under --out_root)
 check_channel.py    sanity check of the channel
 train.py            training (writes runs/<name>/)
 eval_sweep.py       evaluation over a range of SNRs (writes a CSV)
 plots.py            figures from CSVs
+notebooks/01_stage1_B_cifar.ipynb   stage 1 on Google Colab
 ```
 
 ## Conventions
@@ -37,6 +39,36 @@ plots.py            figures from CSVs
 - Average power per complex symbol is normalized to 1.
 - Noise variance per complex symbol = 1 / SNR (linear), split equally between real and imaginary parts.
 - Bandwidth ratio k/n = c / 96 (c = encoder output channels): c = 8 gives 1/12, c = 16 gives 1/6.
+
+## Running on Google Colab
+
+1. Open `notebooks/01_stage1_B_cifar.ipynb` in Colab and select a T4 GPU (Runtime > Change runtime type).
+2. Add a Colab secret named `GH_TOKEN`: a fine-grained GitHub token with read-only access to this repo, with notebook access turned on.
+3. Run all.
+
+Outputs go to `/content/drive/MyDrive/semcom_outputs` on Google Drive. After a disconnection, Run all again and training resumes.
+
+## Outputs and resuming
+
+Every script takes `--out_root` (default `.`). Under it:
+
+```
+<out_root>/runs/<name>/   one folder per training run
+<out_root>/results/       CSVs from eval_sweep.py
+<out_root>/figures/       figures from plots.py
+<out_root>/data/          datasets
+```
+
+Relative `--out`, `--csv` and `--log` paths are resolved under `--out_root`; absolute paths are used as is.
+
+Each run folder holds:
+
+- `config.json`: all settings plus the system letter.
+- `log.csv`: one line per epoch.
+- `model.pt`: weights with the best validation PSNR, used for evaluation.
+- `last.pt`: full state after the latest epoch, saved atomically every epoch.
+
+`--resume` continues from `last.pt`. The settings must match the saved ones, otherwise training stops and lists the differences. If the run is already finished, it does nothing. Without `--resume`, an existing run is never overwritten.
 
 ## Reproducing the results
 
@@ -50,6 +82,9 @@ python train.py --name B_cifar_c8_snr10 --c 8 --snr 10
 python train.py --name B_cifar_c8_snr20 --c 8 --snr 20
 python train.py --name B_cifar_c8_rand  --c 8 --snr_min 0 --snr_max 20
 
+# 2b. run 5: ratio 1/6, random SNR (for the bandwidth comparison)
+python train.py --name B_cifar_c16_rand --c 16 --snr_min 0 --snr_max 20
+
 # 3. evaluate over SNR from -5 to 25 dB
 python eval_sweep.py --runs B_cifar_c8_snr1 B_cifar_c8_snr10 B_cifar_c8_snr20 B_cifar_c8_rand \
                      --out results/cifar_B_mismatch.csv
@@ -58,9 +93,14 @@ python eval_sweep.py --runs B_cifar_c8_snr1 B_cifar_c8_snr10 B_cifar_c8_snr20 B_
 python plots.py --log runs/B_cifar_c8_snr10/log.csv --out figures/train_B_snr10.png
 python plots.py --csv results/cifar_B_mismatch.csv --metric psnr --group train_snr --out figures/B_mismatch_psnr.png
 python plots.py --csv results/cifar_B_mismatch.csv --metric ssim --group train_snr --out figures/B_mismatch_ssim.png
+
+# 5. bandwidth sweep: ratio 1/12 vs 1/6, both trained with random SNR
+python eval_sweep.py --runs B_cifar_c8_rand B_cifar_c16_rand --out results/cifar_B_bandwidth.csv
+python plots.py --csv results/cifar_B_bandwidth.csv --metric psnr --group run --out figures/B_bandwidth_psnr.png
+python plots.py --csv results/cifar_B_bandwidth.csv --metric ssim --group run --out figures/B_bandwidth_ssim.png
 ```
 
-All random seeds are fixed (training seed 42; evaluation noise seeded per SNR and repeat, identical for every model).
+All random seeds are fixed (training seed 42; evaluation noise seeded per SNR and repeat, identical for every model; validation noise is seeded too, so validation PSNR is comparable across epochs).
 
 ## Results CSV format
 

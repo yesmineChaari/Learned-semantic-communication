@@ -2,6 +2,9 @@
 Turn a results CSV into a figure. Figures are NEVER made by hand: always from a CSV,
 so every figure in the article can be regenerated with one command.
 
+Relative --csv, --log and --out paths are resolved under --out_root (default "."); absolute
+paths are used as is.
+
 Examples:
   python plots.py --csv results/cifar_sweep.csv --metric psnr --out figures/psnr_vs_snr.png
   python plots.py --csv results/cifar_mismatch.csv --metric psnr --group train_snr \
@@ -16,12 +19,15 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
+from semcom.paths import resolve
+
 LABELS = {"psnr": "PSNR (dB)", "ssim": "SSIM", "lpips": "LPIPS (lower is better)",
           "sem_acc": "Classification agreement (%)", "clip": "CLIP cosine similarity"}
 
 
 def get_args():
     p = argparse.ArgumentParser()
+    p.add_argument("--out_root", default=".", help="relative --csv, --log and --out paths are under out_root")
     p.add_argument("--csv", nargs="+", help="one or more results CSVs (they are concatenated)")
     p.add_argument("--metric", default="psnr")
     p.add_argument("--group", default="run", help="column used to draw one curve per value")
@@ -33,16 +39,17 @@ def get_args():
 
 def main():
     a = get_args()
-    os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
+    out_path = resolve(a.out_root, a.out)
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
     fig, ax = plt.subplots(figsize=(6, 4.2))
 
     if a.log:
-        df = pd.read_csv(a.log)
+        df = pd.read_csv(resolve(a.out_root, a.log))
         ax.plot(df["epoch"], df["val_psnr_db"], marker="o", ms=3)
         ax.set_xlabel("Epoch")
         ax.set_ylabel(f"Validation PSNR (dB) at {df['val_snr_db'].iloc[0]:g} dB SNR")
     else:
-        df = pd.concat([pd.read_csv(f) for f in a.csv])
+        df = pd.concat([pd.read_csv(resolve(a.out_root, f)) for f in a.csv])
         df = df[df["metric"] == a.metric]
         for key, g in df.groupby(a.group, sort=False):
             g = g.sort_values("test_snr")
@@ -56,8 +63,8 @@ def main():
         ax.set_title(a.title)
     ax.grid(alpha=0.3)
     fig.tight_layout()
-    fig.savefig(a.out, dpi=200)
-    print(f"saved {a.out}")
+    fig.savefig(out_path, dpi=200)
+    print(f"saved {out_path}")
 
 
 if __name__ == "__main__":
