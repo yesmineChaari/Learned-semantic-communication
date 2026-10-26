@@ -1,0 +1,10 @@
+device=cuda | arch=mobilenetv2 | params=2,236,682
+resumed from epoch 53
+epoch  54 | train loss 0.0926 | train acc 0.9689 | test acc 0.9191 | lr 0.00332 | 49s
+epoch  55 | train loss 0.0817 | train acc 0.9734 | test acc 0.9239 | lr 0.00245 | 48s
+epoch  56 | train loss 0.0731 | train acc 0.9756 | test acc 0.9262 | lr 0.00170 | 51s
+epoch  57 | train loss 0.0643 | train acc 0.9792 | test acc 0.9249 | lr 0.00109 | 51s
+epoch  58 | train loss 0.0618 | train acc 0.9799 | test acc 0.9245 | lr 0.00062 | 53s
+epoch  59 | train loss 0.0575 | train acc 0.9818 | test acc 0.9253 | lr 0.00027 | 52s
+epoch  60 | train loss 0.0558 | train acc 0.9819 | test acc 0.9236 | lr 0.00007 | 53s
+done. clean test accuracy = 0.9236. saved to /content/drive/MyDrive/semcom_outputs/classifiers/H2_mobilenetv2/model.pt

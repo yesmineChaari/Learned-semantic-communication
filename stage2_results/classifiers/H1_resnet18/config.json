@@ -1,0 +1,15 @@
+{
+  "name": "H1_resnet18",
+  "arch": "resnet18",
+  "out_root": "/content/drive/MyDrive/semcom_outputs",
+  "data_root": null,
+  "epochs": 60,
+  "batch": 128,
+  "lr": 0.1,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "subset": null,
+  "seed": 42,
+  "workers": 2,
+  "resume": true
+}

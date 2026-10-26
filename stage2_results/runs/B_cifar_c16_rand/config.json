@@ -1,0 +1,20 @@
+{
+  "name": "B_cifar_c16_rand",
+  "out_root": "/content/drive/MyDrive/semcom_outputs",
+  "dataset": "cifar10",
+  "data_root": null,
+  "c": 16,
+  "channel": "awgn",
+  "snr": null,
+  "snr_min": 0.0,
+  "snr_max": 20.0,
+  "loss": "mse",
+  "epochs": 30,
+  "batch": 64,
+  "lr": 0.001,
+  "subset": null,
+  "seed": 42,
+  "workers": 2,
+  "resume": true,
+  "system": "B"
+}
