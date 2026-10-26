@@ -145,12 +145,20 @@ def bits_to_bytes(bits: torch.Tensor, n_bytes: int) -> bytes:
 
 # ---------------------------------------------------------------- link
 
+def sionna_device(device) -> str:
+    """Device name in Sionna's form: 'cpu' or 'cuda:<index>' (Sionna rejects a bare 'cuda')."""
+    d = torch.device(device)
+    if d.type == "cpu":
+        return "cpu"
+    return f"cuda:{d.index if d.index is not None else torch.cuda.current_device()}"
+
+
 class LinkSim:
     """5G LDPC + QAM link for one MCS on one device (built once, reused for all images)."""
 
     def __init__(self, mcs: MCS, device, num_iter: int = 20):
         self.mcs = mcs
-        self.device = device
+        self.device = device = sionna_device(device)
         self.encoder = LDPC5GEncoder(k=mcs.info_per_cw, n=N_CW, num_bits_per_symbol=mcs.m, device=device)
         self.decoder = LDPC5GDecoder(self.encoder, num_iter=num_iter, hard_out=True,
                                      return_infobits=True, device=device)
