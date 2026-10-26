@@ -19,6 +19,7 @@ Each Colab stage has its own self-contained folder in `colab_runs/`, holding its
 | `colab_runs/stage1_B_cifar/` | System B on CIFAR-10: runs 1 to 5, mismatch and bandwidth sweeps | done |
 | `colab_runs/stage2_C_cifar/` | Helper classifiers H1/H2, re-evaluation of B (last epoch), lambda tuning on a holdout, system C runs 6 and 7, ablation without the semantic term, lambda_s dose-response (runs 8 to 10 skipped) | done |
 | `colab_runs/stage3_A_kodak/` | System A on the 24 Kodak images: A-ideal (Shannon bound) and A-practical (5G LDPC + QAM, 5 MCS, via Sionna), same symbol budget as B and C (ratio 1/12) | done |
+| `colab_runs/stage4_div2k_kodak/` | Systems B and C trained on DIV2K (random 128x128 crops), lambda tuning of C on the DIV2K validation photos, runs 11 and 12, evaluation of B and C on Kodak with the same budget, noise and metrics as A, figures comparing A, B and C | ready to run |
 
 The outputs of each stage, as produced on Colab, are in `stage<N>_results/` at the root: training logs and configs (`runs/`), result CSVs (`results/`) and figures (`figures/`). Checkpoints and datasets are not in the repository.
 
