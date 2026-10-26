@@ -1,0 +1,265 @@
+24 Kodak images, c = 8, k = 98304 symbols per image, device cuda
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+A-QPSK-1/2       SNR   -5.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-1/2       SNR   -2.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-1/2       SNR   -1.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-1/2       SNR   -0.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-1/2       SNR    0.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-1/2       SNR    0.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-1/2       SNR    1.0 dB | psnr  13.45 | intact 0/240 corrupted-decoded 8/240 lost 232/240
+A-QPSK-1/2       SNR    1.5 dB | psnr  26.28 | intact 229/240 corrupted-decoded 11/240 lost 0/240
+A-QPSK-1/2       SNR    2.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    2.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    3.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    3.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    4.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    4.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    5.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    5.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    6.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    6.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    7.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    7.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    8.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    8.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    9.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR    9.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   10.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   10.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   11.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   11.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   12.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   12.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   13.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   13.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   14.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   14.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   15.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   15.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   16.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   16.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   17.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   17.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   20.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   22.5 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-1/2       SNR   25.0 dB | psnr  26.71 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   -5.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR   -2.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR   -1.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR   -0.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR    0.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR    0.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR    1.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR    1.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR    2.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR    2.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR    3.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR    3.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-QPSK-3/4       SNR    4.0 dB | psnr  13.56 | intact 0/240 corrupted-decoded 3/240 lost 237/240
+A-QPSK-3/4       SNR    4.5 dB | psnr  28.56 | intact 239/240 corrupted-decoded 1/240 lost 0/240
+A-QPSK-3/4       SNR    5.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR    5.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR    6.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR    6.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR    7.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR    7.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR    8.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR    8.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR    9.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR    9.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   10.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   10.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   11.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   11.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   12.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   12.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   13.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   13.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   14.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   14.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   15.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   15.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   16.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   16.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   17.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   17.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   20.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   22.5 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-QPSK-3/4       SNR   25.0 dB | psnr  28.56 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   -5.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR   -2.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR   -1.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR   -0.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    0.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    0.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    1.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    1.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    2.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    2.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    3.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    3.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    4.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    4.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    5.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    5.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    6.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-1/2      SNR    6.5 dB | psnr  18.19 | intact 37/240 corrupted-decoded 187/240 lost 16/240
+A-16QAM-1/2      SNR    7.0 dB | psnr  29.72 | intact 239/240 corrupted-decoded 1/240 lost 0/240
+A-16QAM-1/2      SNR    7.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR    8.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR    8.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR    9.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR    9.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   10.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   10.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   11.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   11.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   12.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   12.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   13.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   13.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   14.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   14.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   15.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   15.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   16.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   16.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   17.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   17.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   20.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   22.5 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-1/2      SNR   25.0 dB | psnr  29.79 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   -5.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR   -2.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR   -1.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR   -0.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    0.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    0.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    1.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    1.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    2.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    2.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    3.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    3.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    4.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    4.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    5.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    5.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    6.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    6.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    7.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    7.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    8.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    8.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    9.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR    9.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-16QAM-3/4      SNR   10.0 dB | psnr  13.62 | intact 0/240 corrupted-decoded 4/240 lost 236/240
+A-16QAM-3/4      SNR   10.5 dB | psnr  28.46 | intact 143/240 corrupted-decoded 82/240 lost 15/240
+A-16QAM-3/4      SNR   11.0 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   11.5 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   12.0 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   12.5 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   13.0 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   13.5 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   14.0 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   14.5 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   15.0 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   15.5 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   16.0 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   16.5 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   17.0 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   17.5 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   20.0 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   22.5 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-16QAM-3/4      SNR   25.0 dB | psnr  31.61 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-64QAM-2/3      SNR   -5.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   -2.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   -1.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   -0.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    0.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    0.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    1.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    1.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    2.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    2.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    3.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    3.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    4.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    4.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    5.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    5.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    6.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    6.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    7.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    7.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    8.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    8.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    9.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR    9.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   10.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   10.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   11.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   11.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   12.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   12.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   13.0 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   13.5 dB | psnr  13.64 | intact 0/240 corrupted-decoded 0/240 lost 240/240
+A-64QAM-2/3      SNR   14.0 dB | psnr  20.89 | intact 17/240 corrupted-decoded 176/240 lost 47/240
+A-64QAM-2/3      SNR   14.5 dB | psnr  32.98 | intact 228/240 corrupted-decoded 12/240 lost 0/240
+A-64QAM-2/3      SNR   15.0 dB | psnr  32.99 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-64QAM-2/3      SNR   15.5 dB | psnr  32.99 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-64QAM-2/3      SNR   16.0 dB | psnr  32.99 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-64QAM-2/3      SNR   16.5 dB | psnr  32.99 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-64QAM-2/3      SNR   17.0 dB | psnr  32.99 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-64QAM-2/3      SNR   17.5 dB | psnr  32.99 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-64QAM-2/3      SNR   20.0 dB | psnr  32.99 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-64QAM-2/3      SNR   22.5 dB | psnr  32.99 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-64QAM-2/3      SNR   25.0 dB | psnr  32.99 | intact 240/240 corrupted-decoded 0/240 lost 0/240
+A-practical-best SNR   -5.0 dB | best MCS QPSK-1/2 | psnr  13.64
+A-practical-best SNR   -2.5 dB | best MCS QPSK-1/2 | psnr  13.64
+A-practical-best SNR   -1.0 dB | best MCS QPSK-1/2 | psnr  13.64
+A-practical-best SNR   -0.5 dB | best MCS QPSK-1/2 | psnr  13.64
+A-practical-best SNR    0.0 dB | best MCS QPSK-1/2 | psnr  13.64
+A-practical-best SNR    0.5 dB | best MCS QPSK-1/2 | psnr  13.64
+A-practical-best SNR    1.0 dB | best MCS QPSK-3/4 | psnr  13.64
+A-practical-best SNR    1.5 dB | best MCS QPSK-1/2 | psnr  26.28
+A-practical-best SNR    2.0 dB | best MCS QPSK-1/2 | psnr  26.71
+A-practical-best SNR    2.5 dB | best MCS QPSK-1/2 | psnr  26.71
+A-practical-best SNR    3.0 dB | best MCS QPSK-1/2 | psnr  26.71
+A-practical-best SNR    3.5 dB | best MCS QPSK-1/2 | psnr  26.71
+A-practical-best SNR    4.0 dB | best MCS QPSK-1/2 | psnr  26.71
+A-practical-best SNR    4.5 dB | best MCS QPSK-3/4 | psnr  28.56
+A-practical-best SNR    5.0 dB | best MCS QPSK-3/4 | psnr  28.56
+A-practical-best SNR    5.5 dB | best MCS QPSK-3/4 | psnr  28.56
+A-practical-best SNR    6.0 dB | best MCS QPSK-3/4 | psnr  28.56
+A-practical-best SNR    6.5 dB | best MCS QPSK-3/4 | psnr  28.56
+A-practical-best SNR    7.0 dB | best MCS 16QAM-1/2 | psnr  29.72
+A-practical-best SNR    7.5 dB | best MCS 16QAM-1/2 | psnr  29.79
+A-practical-best SNR    8.0 dB | best MCS 16QAM-1/2 | psnr  29.79
+A-practical-best SNR    8.5 dB | best MCS 16QAM-1/2 | psnr  29.79
+A-practical-best SNR    9.0 dB | best MCS 16QAM-1/2 | psnr  29.79
+A-practical-best SNR    9.5 dB | best MCS 16QAM-1/2 | psnr  29.79
+A-practical-best SNR   10.0 dB | best MCS 16QAM-1/2 | psnr  29.79
+A-practical-best SNR   10.5 dB | best MCS 16QAM-1/2 | psnr  29.79
+A-practical-best SNR   11.0 dB | best MCS 16QAM-3/4 | psnr  31.61
+A-practical-best SNR   11.5 dB | best MCS 16QAM-3/4 | psnr  31.61
+A-practical-best SNR   12.0 dB | best MCS 16QAM-3/4 | psnr  31.61
+A-practical-best SNR   12.5 dB | best MCS 16QAM-3/4 | psnr  31.61
+A-practical-best SNR   13.0 dB | best MCS 16QAM-3/4 | psnr  31.61
+A-practical-best SNR   13.5 dB | best MCS 16QAM-3/4 | psnr  31.61
+A-practical-best SNR   14.0 dB | best MCS 16QAM-3/4 | psnr  31.61
+A-practical-best SNR   14.5 dB | best MCS 64QAM-2/3 | psnr  32.98
+A-practical-best SNR   15.0 dB | best MCS 64QAM-2/3 | psnr  32.99
+A-practical-best SNR   15.5 dB | best MCS 64QAM-2/3 | psnr  32.99
+A-practical-best SNR   16.0 dB | best MCS 64QAM-2/3 | psnr  32.99
+A-practical-best SNR   16.5 dB | best MCS 64QAM-2/3 | psnr  32.99
+A-practical-best SNR   17.0 dB | best MCS 64QAM-2/3 | psnr  32.99
+A-practical-best SNR   17.5 dB | best MCS 64QAM-2/3 | psnr  32.99
+A-practical-best SNR   20.0 dB | best MCS 64QAM-2/3 | psnr  32.99
+A-practical-best SNR   22.5 dB | best MCS 64QAM-2/3 | psnr  32.99
+A-practical-best SNR   25.0 dB | best MCS 64QAM-2/3 | psnr  32.99
+fresh metric calls on corrupted JPEGs: 485
+saved 2107 rows to /content/drive/MyDrive/semcom_outputs/results/kodak_A_practical.csv

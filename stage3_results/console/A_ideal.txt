@@ -1,0 +1,73 @@
+24 Kodak images, c = 8, k = 98304 symbols per image, device cuda
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Downloading: "https://download.pytorch.org/models/vgg16-397923af.pth" to /root/.cache/torch/hub/checkpoints/vgg16-397923af.pth
+  0%|          | 0.00/528M [00:00<?, ?B/s]  3%|▎         | 14.6M/528M [00:00<00:03, 153MB/s]  7%|▋         | 37.5M/528M [00:00<00:02, 204MB/s] 11%|█         | 59.2M/528M [00:00<00:02, 214MB/s] 15%|█▌        | 79.8M/528M [00:00<00:02, 207MB/s] 19%|█▉        | 99.6M/528M [00:00<00:02, 183MB/s] 22%|██▏       | 118M/528M [00:00<00:02, 171MB/s]  25%|██▌       | 134M/528M [00:00<00:02, 168MB/s] 29%|██▊       | 151M/528M [00:00<00:02, 169MB/s] 32%|███▏      | 169M/528M [00:00<00:02, 177MB/s] 35%|███▌      | 187M/528M [00:01<00:02, 178MB/s] 39%|███▊      | 204M/528M [00:01<00:01, 174MB/s] 42%|████▏     | 220M/528M [00:01<00:01, 163MB/s] 45%|████▍     | 236M/528M [00:01<00:01, 158MB/s] 48%|████▊     | 252M/528M [00:01<00:01, 157MB/s] 51%|█████     | 267M/528M [00:01<00:01, 139MB/s] 53%|█████▎    | 282M/528M [00:01<00:01, 143MB/s] 56%|█████▋    | 298M/528M [00:01<00:01, 150MB/s] 60%|█████▉    | 316M/528M [00:01<00:01, 163MB/s] 63%|██████▎   | 334M/528M [00:02<00:01, 168MB/s] 66%|██████▋   | 350M/528M [00:02<00:01, 164MB/s] 69%|██████▉   | 366M/528M [00:02<00:01, 164MB/s] 72%|███████▏  | 382M/528M [00:02<00:00, 167MB/s] 76%|███████▌  | 398M/528M [00:02<00:00, 165MB/s] 79%|███████▉  | 416M/528M [00:02<00:00, 171MB/s] 82%|████████▏ | 434M/528M [00:02<00:00, 174MB/s] 86%|████████▌ | 452M/528M [00:02<00:00, 180MB/s] 89%|████████▉ | 470M/528M [00:02<00:00, 179MB/s] 92%|█████████▏| 487M/528M [00:07<00:03, 13.3MB/s] 94%|█████████▍| 499M/528M [00:07<00:01, 15.6MB/s] 97%|█████████▋| 513M/528M [00:07<00:00, 20.8MB/s]100%|██████████| 528M/528M [00:07<00:00, 71.6MB/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+  0%|          | 0.00/20.5M [00:00<?, ?B/s] 50%|████▉     | 10.1M/20.5M [00:00<00:00, 102MB/s]100%|██████████| 20.5M/20.5M [00:00<00:00, 140MB/s]
+A-ideal  SNR   -5.0 dB | psnr  21.23 | lost 4/24 | quality min/mean/max 0/2.9/6
+A-ideal  SNR   -4.5 dB | psnr  21.85 | lost 3/24 | quality min/mean/max 0/3.4/6
+A-ideal  SNR   -4.0 dB | psnr  22.65 | lost 2/24 | quality min/mean/max 0/4.0/7
+A-ideal  SNR   -3.5 dB | psnr  23.48 | lost 1/24 | quality min/mean/max 0/4.8/8
+A-ideal  SNR   -3.0 dB | psnr  23.97 | lost 1/24 | quality min/mean/max 0/5.4/9
+A-ideal  SNR   -2.5 dB | psnr  24.38 | lost 1/24 | quality min/mean/max 0/6.1/10
+A-ideal  SNR   -2.0 dB | psnr  25.11 | lost 0/24 | quality min/mean/max 2/6.9/11
+A-ideal  SNR   -1.5 dB | psnr  25.59 | lost 0/24 | quality min/mean/max 3/7.8/13
+A-ideal  SNR   -1.0 dB | psnr  25.94 | lost 0/24 | quality min/mean/max 3/8.6/14
+A-ideal  SNR   -0.5 dB | psnr  26.38 | lost 0/24 | quality min/mean/max 4/9.7/15
+A-ideal  SNR    0.0 dB | psnr  26.71 | lost 0/24 | quality min/mean/max 4/10.6/17
+A-ideal  SNR    0.5 dB | psnr  27.10 | lost 0/24 | quality min/mean/max 5/11.8/19
+A-ideal  SNR    1.0 dB | psnr  27.46 | lost 0/24 | quality min/mean/max 5/13.1/21
+A-ideal  SNR    1.5 dB | psnr  27.81 | lost 0/24 | quality min/mean/max 6/14.4/23
+A-ideal  SNR    2.0 dB | psnr  28.15 | lost 0/24 | quality min/mean/max 6/15.9/26
+A-ideal  SNR    2.5 dB | psnr  28.51 | lost 0/24 | quality min/mean/max 7/17.6/29
+A-ideal  SNR    3.0 dB | psnr  28.80 | lost 0/24 | quality min/mean/max 8/19.2/32
+A-ideal  SNR    3.5 dB | psnr  29.09 | lost 0/24 | quality min/mean/max 9/21.0/35
+A-ideal  SNR    4.0 dB | psnr  29.38 | lost 0/24 | quality min/mean/max 9/23.0/39
+A-ideal  SNR    4.5 dB | psnr  29.65 | lost 0/24 | quality min/mean/max 10/25.0/43
+A-ideal  SNR    5.0 dB | psnr  29.92 | lost 0/24 | quality min/mean/max 11/27.2/47
+A-ideal  SNR    5.5 dB | psnr  30.19 | lost 0/24 | quality min/mean/max 12/29.6/51
+A-ideal  SNR    6.0 dB | psnr  30.47 | lost 0/24 | quality min/mean/max 13/32.3/55
+A-ideal  SNR    6.5 dB | psnr  30.70 | lost 0/24 | quality min/mean/max 14/34.8/59
+A-ideal  SNR    7.0 dB | psnr  30.94 | lost 0/24 | quality min/mean/max 15/37.4/62
+A-ideal  SNR    7.5 dB | psnr  31.19 | lost 0/24 | quality min/mean/max 17/40.0/65
+A-ideal  SNR    8.0 dB | psnr  31.41 | lost 0/24 | quality min/mean/max 18/42.6/67
+A-ideal  SNR    8.5 dB | psnr  31.64 | lost 0/24 | quality min/mean/max 19/45.1/70
+A-ideal  SNR    9.0 dB | psnr  31.86 | lost 0/24 | quality min/mean/max 20/47.5/72
+A-ideal  SNR    9.5 dB | psnr  32.06 | lost 0/24 | quality min/mean/max 21/49.8/73
+A-ideal  SNR   10.0 dB | psnr  32.28 | lost 0/24 | quality min/mean/max 23/52.1/76
+A-ideal  SNR   10.5 dB | psnr  32.48 | lost 0/24 | quality min/mean/max 24/54.3/77
+A-ideal  SNR   11.0 dB | psnr  32.69 | lost 0/24 | quality min/mean/max 25/56.4/79
+A-ideal  SNR   11.5 dB | psnr  32.88 | lost 0/24 | quality min/mean/max 27/58.4/80
+A-ideal  SNR   12.0 dB | psnr  33.06 | lost 0/24 | quality min/mean/max 28/60.1/81
+A-ideal  SNR   12.5 dB | psnr  33.26 | lost 0/24 | quality min/mean/max 30/62.1/82
+A-ideal  SNR   13.0 dB | psnr  33.44 | lost 0/24 | quality min/mean/max 31/63.9/83
+A-ideal  SNR   13.5 dB | psnr  33.64 | lost 0/24 | quality min/mean/max 33/65.6/84
+A-ideal  SNR   14.0 dB | psnr  33.81 | lost 0/24 | quality min/mean/max 35/67.2/84
+A-ideal  SNR   14.5 dB | psnr  33.97 | lost 0/24 | quality min/mean/max 36/68.5/85
+A-ideal  SNR   15.0 dB | psnr  34.14 | lost 0/24 | quality min/mean/max 38/69.9/86
+A-ideal  SNR   15.5 dB | psnr  34.31 | lost 0/24 | quality min/mean/max 40/71.3/87
+A-ideal  SNR   16.0 dB | psnr  34.49 | lost 0/24 | quality min/mean/max 42/72.7/87
+A-ideal  SNR   16.5 dB | psnr  34.65 | lost 0/24 | quality min/mean/max 44/73.8/88
+A-ideal  SNR   17.0 dB | psnr  34.79 | lost 0/24 | quality min/mean/max 45/74.9/88
+A-ideal  SNR   17.5 dB | psnr  34.98 | lost 0/24 | quality min/mean/max 48/76.1/89
+A-ideal  SNR   18.0 dB | psnr  35.13 | lost 0/24 | quality min/mean/max 50/77.1/89
+A-ideal  SNR   18.5 dB | psnr  35.28 | lost 0/24 | quality min/mean/max 52/78.1/89
+A-ideal  SNR   19.0 dB | psnr  35.41 | lost 0/24 | quality min/mean/max 54/79.0/90
+A-ideal  SNR   19.5 dB | psnr  35.57 | lost 0/24 | quality min/mean/max 55/79.8/90
+A-ideal  SNR   20.0 dB | psnr  35.70 | lost 0/24 | quality min/mean/max 57/80.5/91
+A-ideal  SNR   20.5 dB | psnr  35.89 | lost 0/24 | quality min/mean/max 59/81.5/91
+A-ideal  SNR   21.0 dB | psnr  36.00 | lost 0/24 | quality min/mean/max 60/82.1/92
+A-ideal  SNR   21.5 dB | psnr  36.15 | lost 0/24 | quality min/mean/max 62/82.8/92
+A-ideal  SNR   22.0 dB | psnr  36.30 | lost 0/24 | quality min/mean/max 63/83.5/92
+A-ideal  SNR   22.5 dB | psnr  36.41 | lost 0/24 | quality min/mean/max 64/84.0/92
+A-ideal  SNR   23.0 dB | psnr  36.54 | lost 0/24 | quality min/mean/max 65/84.5/93
+A-ideal  SNR   23.5 dB | psnr  36.70 | lost 0/24 | quality min/mean/max 67/85.2/93
+A-ideal  SNR   24.0 dB | psnr  36.84 | lost 0/24 | quality min/mean/max 68/85.7/93
+A-ideal  SNR   24.5 dB | psnr  36.95 | lost 0/24 | quality min/mean/max 69/86.2/93
+A-ideal  SNR   25.0 dB | psnr  37.03 | lost 0/24 | quality min/mean/max 70/86.5/93
+saved 488 rows to /content/drive/MyDrive/semcom_outputs/results/kodak_A_ideal.csv
