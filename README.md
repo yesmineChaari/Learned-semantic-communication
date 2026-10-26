@@ -6,7 +6,7 @@ We compare three ways of sending images over a noisy wireless channel with the s
 
 | System | Description | Status |
 |---|---|---|
-| A | Separated scheme: JPEG + channel coding + modulation | to do |
+| A | Separated scheme: JPEG + channel coding + modulation | code ready on Kodak (stage 3) |
 | B | Syntactic DeepJSCC, trained with MSE | done (stage 1) |
 | C | Semantic DeepJSCC, same network, perceptual + semantic loss | done on CIFAR-10 (stage 2) |
 
@@ -18,6 +18,7 @@ Each Colab stage has its own self-contained folder in `colab_runs/`, holding its
 |---|---|---|
 | `colab_runs/stage1_B_cifar/` | System B on CIFAR-10: runs 1 to 5, mismatch and bandwidth sweeps | done |
 | `colab_runs/stage2_C_cifar/` | Helper classifiers H1/H2, re-evaluation of B (last epoch), lambda tuning on a holdout, system C runs 6 and 7, ablation without the semantic term, lambda_s dose-response (runs 8 to 10 skipped) | done |
+| `colab_runs/stage3_A_kodak/` | System A on the 24 Kodak images: A-ideal (Shannon bound) and A-practical (5G LDPC + QAM, 5 MCS, via Sionna), same symbol budget as B and C (ratio 1/12) | ready to run |
 
 The outputs of each stage, as produced on Colab, are in `stage<N>_results/` at the root: training logs and configs (`runs/`), result CSVs (`results/`) and figures (`figures/`). Checkpoints and datasets are not in the repository.
 
