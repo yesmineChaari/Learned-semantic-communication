@@ -1,0 +1,26 @@
+[div2k] valid: 100 npy files already there
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+B_div2k_tune              test SNR    0.0 dB | psnr 23.756 | ssim 0.683 | lpips 0.459 | sem_dist 0.204
+B_div2k_tune              test SNR    5.0 dB | psnr 25.769 | ssim 0.756 | lpips 0.374 | sem_dist 0.115
+B_div2k_tune              test SNR   10.0 dB | psnr 26.721 | ssim 0.784 | lpips 0.330 | sem_dist 0.082
+B_div2k_tune              test SNR   15.0 dB | psnr 27.080 | ssim 0.793 | lpips 0.312 | sem_dist 0.072
+B_div2k_tune              test SNR   20.0 dB | psnr 27.201 | ssim 0.796 | lpips 0.306 | sem_dist 0.070
+C_div2k_tune_p0.01_s0     test SNR    0.0 dB | psnr 23.762 | ssim 0.705 | lpips 0.406 | sem_dist 0.156
+C_div2k_tune_p0.01_s0     test SNR    5.0 dB | psnr 25.774 | ssim 0.770 | lpips 0.315 | sem_dist 0.083
+C_div2k_tune_p0.01_s0     test SNR   10.0 dB | psnr 26.725 | ssim 0.794 | lpips 0.274 | sem_dist 0.059
+C_div2k_tune_p0.01_s0     test SNR   15.0 dB | psnr 27.082 | ssim 0.802 | lpips 0.260 | sem_dist 0.053
+C_div2k_tune_p0.01_s0     test SNR   20.0 dB | psnr 27.203 | ssim 0.805 | lpips 0.256 | sem_dist 0.052
+C_div2k_tune_p0.03_s0     test SNR    0.0 dB | psnr 23.613 | ssim 0.699 | lpips 0.389 | sem_dist 0.152
+C_div2k_tune_p0.03_s0     test SNR    5.0 dB | psnr 25.472 | ssim 0.755 | lpips 0.306 | sem_dist 0.085
+C_div2k_tune_p0.03_s0     test SNR   10.0 dB | psnr 26.319 | ssim 0.776 | lpips 0.272 | sem_dist 0.063
+C_div2k_tune_p0.03_s0     test SNR   15.0 dB | psnr 26.626 | ssim 0.783 | lpips 0.262 | sem_dist 0.056
+C_div2k_tune_p0.03_s0     test SNR   20.0 dB | psnr 26.728 | ssim 0.785 | lpips 0.259 | sem_dist 0.054
+C_div2k_tune_p0.1_s0      test SNR    0.0 dB | psnr 23.115 | ssim 0.682 | lpips 0.389 | sem_dist 0.153
+C_div2k_tune_p0.1_s0      test SNR    5.0 dB | psnr 24.781 | ssim 0.727 | lpips 0.320 | sem_dist 0.096
+C_div2k_tune_p0.1_s0      test SNR   10.0 dB | psnr 25.501 | ssim 0.743 | lpips 0.295 | sem_dist 0.076
+C_div2k_tune_p0.1_s0      test SNR   15.0 dB | psnr 25.763 | ssim 0.748 | lpips 0.287 | sem_dist 0.071
+C_div2k_tune_p0.1_s0      test SNR   20.0 dB | psnr 25.848 | ssim 0.750 | lpips 0.284 | sem_dist 0.069
+saved 80 rows to /kaggle/working/semcom_outputs/results/tune_div2k_lp.csv

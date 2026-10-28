@@ -1,0 +1,34 @@
+[div2k] train: 800 npy files already there
+[div2k] valid: 100 npy files already there
+div2k: 800 train images (train), 12800 crops per epoch, 400 iterations per epoch (batch 32)
+device=cuda | params=143,443 | bandwidth ratio k/n = 1/12
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+epoch   1 | train loss 0.09874 (MSE 0.03294) | val PSNR 19.99 dB, LPIPS 0.5960 @ 10.0 dB SNR | 137s
+epoch   2 | train loss 0.06238 (MSE 0.00894) | val PSNR 21.17 dB, LPIPS 0.5043 @ 10.0 dB SNR | 137s
+epoch   3 | train loss 0.04947 (MSE 0.00678) | val PSNR 23.29 dB, LPIPS 0.4098 @ 10.0 dB SNR | 137s
+epoch   4 | train loss 0.04213 (MSE 0.00549) | val PSNR 23.53 dB, LPIPS 0.3866 @ 10.0 dB SNR | 137s
+epoch   5 | train loss 0.03955 (MSE 0.00522) | val PSNR 23.43 dB, LPIPS 0.3690 @ 10.0 dB SNR | 137s
+epoch   6 | train loss 0.03736 (MSE 0.00476) | val PSNR 23.83 dB, LPIPS 0.3612 @ 10.0 dB SNR | 137s
+epoch   7 | train loss 0.03664 (MSE 0.00475) | val PSNR 24.02 dB, LPIPS 0.3521 @ 10.0 dB SNR | 137s
+epoch   8 | train loss 0.03568 (MSE 0.00460) | val PSNR 23.98 dB, LPIPS 0.3503 @ 10.0 dB SNR | 137s
+epoch   9 | train loss 0.03511 (MSE 0.00452) | val PSNR 24.11 dB, LPIPS 0.3437 @ 10.0 dB SNR | 137s
+epoch  10 | train loss 0.03470 (MSE 0.00448) | val PSNR 23.98 dB, LPIPS 0.3418 @ 10.0 dB SNR | 137s
+epoch  11 | train loss 0.03435 (MSE 0.00446) | val PSNR 23.88 dB, LPIPS 0.3371 @ 10.0 dB SNR | 137s
+epoch  12 | train loss 0.03380 (MSE 0.00436) | val PSNR 24.23 dB, LPIPS 0.3266 @ 10.0 dB SNR | 137s
+epoch  13 | train loss 0.03150 (MSE 0.00374) | val PSNR 25.03 dB, LPIPS 0.3157 @ 10.0 dB SNR | 137s
+epoch  14 | train loss 0.03142 (MSE 0.00371) | val PSNR 25.04 dB, LPIPS 0.3140 @ 10.0 dB SNR | 137s
+epoch  15 | train loss 0.03097 (MSE 0.00362) | val PSNR 25.07 dB, LPIPS 0.3121 @ 10.0 dB SNR | 137s
+epoch  16 | train loss 0.03087 (MSE 0.00362) | val PSNR 25.16 dB, LPIPS 0.3099 @ 10.0 dB SNR | 137s
+epoch  17 | train loss 0.03077 (MSE 0.00363) | val PSNR 25.21 dB, LPIPS 0.3081 @ 10.0 dB SNR | 137s
+epoch  18 | train loss 0.03052 (MSE 0.00354) | val PSNR 25.17 dB, LPIPS 0.3061 @ 10.0 dB SNR | 137s
+epoch  19 | train loss 0.03031 (MSE 0.00359) | val PSNR 25.30 dB, LPIPS 0.3041 @ 10.0 dB SNR | 137s
+epoch  20 | train loss 0.03020 (MSE 0.00355) | val PSNR 25.28 dB, LPIPS 0.3024 @ 10.0 dB SNR | 137s
+epoch  21 | train loss 0.03009 (MSE 0.00352) | val PSNR 25.37 dB, LPIPS 0.3008 @ 10.0 dB SNR | 137s
+epoch  22 | train loss 0.03001 (MSE 0.00355) | val PSNR 25.37 dB, LPIPS 0.2990 @ 10.0 dB SNR | 137s
+epoch  23 | train loss 0.02970 (MSE 0.00347) | val PSNR 25.43 dB, LPIPS 0.2974 @ 10.0 dB SNR | 137s
+epoch  24 | train loss 0.02976 (MSE 0.00348) | val PSNR 25.46 dB, LPIPS 0.2966 @ 10.0 dB SNR | 137s
+epoch  25 | train loss 0.02946 (MSE 0.00344) | val PSNR 25.50 dB, LPIPS 0.2947 @ 10.0 dB SNR | 137s
+done. saved the last-epoch model to /kaggle/working/semcom_outputs/runs/C_div2k_tune_p0.1_s0/last.pt

@@ -1,0 +1,38 @@
+[div2k] train: 800 npy files already there
+[div2k] valid: 100 npy files already there
+div2k: 800 train images (train), 12800 crops per epoch, 400 iterations per epoch (batch 32)
+device=cuda | params=143,443 | bandwidth ratio k/n = 1/12
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Downloading: "https://download.pytorch.org/models/vgg16-397923af.pth" to /root/.cache/torch/hub/checkpoints/vgg16-397923af.pth
+  0%|          | 0.00/528M [00:00<?, ?B/s]  4%|▍         | 20.9M/528M [00:00<00:02, 219MB/s]  8%|▊         | 44.5M/528M [00:00<00:02, 235MB/s] 13%|█▎        | 68.0M/528M [00:00<00:02, 240MB/s] 17%|█▋        | 92.1M/528M [00:00<00:01, 245MB/s] 22%|██▏       | 116M/528M [00:00<00:01, 245MB/s]  26%|██▋       | 139M/528M [00:00<00:01, 235MB/s] 31%|███       | 162M/528M [00:00<00:01, 237MB/s] 35%|███▌      | 185M/528M [00:00<00:01, 221MB/s] 40%|███▉      | 209M/528M [00:00<00:01, 229MB/s] 44%|████▍     | 232M/528M [00:01<00:01, 235MB/s] 48%|████▊     | 255M/528M [00:01<00:01, 229MB/s] 53%|█████▎    | 279M/528M [00:01<00:01, 235MB/s] 57%|█████▋    | 302M/528M [00:01<00:01, 236MB/s] 62%|██████▏   | 325M/528M [00:01<00:00, 238MB/s] 66%|██████▌   | 349M/528M [00:01<00:00, 241MB/s] 70%|███████   | 372M/528M [00:01<00:00, 233MB/s] 75%|███████▍  | 395M/528M [00:01<00:00, 234MB/s] 79%|███████▉  | 418M/528M [00:01<00:00, 239MB/s] 84%|████████▎ | 442M/528M [00:01<00:00, 241MB/s] 88%|████████▊ | 465M/528M [00:02<00:00, 242MB/s] 93%|█████████▎| 489M/528M [00:02<00:00, 244MB/s] 97%|█████████▋| 512M/528M [00:02<00:00, 239MB/s]100%|██████████| 528M/528M [00:02<00:00, 237MB/s]
+Downloading: "https://download.pytorch.org/models/resnet50-0676ba61.pth" to /root/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth
+  0%|          | 0.00/97.8M [00:00<?, ?B/s] 20%|█▉        | 19.2M/97.8M [00:00<00:00, 201MB/s] 41%|████      | 40.1M/97.8M [00:00<00:00, 211MB/s] 63%|██████▎   | 61.6M/97.8M [00:00<00:00, 217MB/s] 85%|████████▌ | 83.2M/97.8M [00:00<00:00, 221MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 218MB/s]
+epoch   1 | train loss 0.04829 (MSE 0.02267) | val PSNR 21.14 dB, LPIPS 0.5857 @ 10.0 dB SNR | 141s
+epoch   2 | train loss 0.02663 (MSE 0.00755) | val PSNR 23.03 dB, LPIPS 0.4528 @ 10.0 dB SNR | 144s
+epoch   3 | train loss 0.02018 (MSE 0.00531) | val PSNR 22.62 dB, LPIPS 0.4139 @ 10.0 dB SNR | 145s
+epoch   4 | train loss 0.01855 (MSE 0.00500) | val PSNR 23.59 dB, LPIPS 0.3892 @ 10.0 dB SNR | 145s
+epoch   5 | train loss 0.01755 (MSE 0.00474) | val PSNR 23.92 dB, LPIPS 0.3739 @ 10.0 dB SNR | 145s
+epoch   6 | train loss 0.01678 (MSE 0.00449) | val PSNR 23.53 dB, LPIPS 0.3755 @ 10.0 dB SNR | 145s
+epoch   7 | train loss 0.01662 (MSE 0.00454) | val PSNR 24.22 dB, LPIPS 0.3572 @ 10.0 dB SNR | 145s
+epoch   8 | train loss 0.01582 (MSE 0.00420) | val PSNR 24.61 dB, LPIPS 0.3471 @ 10.0 dB SNR | 145s
+epoch   9 | train loss 0.01502 (MSE 0.00391) | val PSNR 24.30 dB, LPIPS 0.3321 @ 10.0 dB SNR | 145s
+epoch  10 | train loss 0.01479 (MSE 0.00392) | val PSNR 25.03 dB, LPIPS 0.3209 @ 10.0 dB SNR | 145s
+epoch  11 | train loss 0.01419 (MSE 0.00369) | val PSNR 25.39 dB, LPIPS 0.3161 @ 10.0 dB SNR | 145s
+epoch  12 | train loss 0.01390 (MSE 0.00364) | val PSNR 25.40 dB, LPIPS 0.3052 @ 10.0 dB SNR | 145s
+epoch  13 | train loss 0.01287 (MSE 0.00316) | val PSNR 25.87 dB, LPIPS 0.2973 @ 10.0 dB SNR | 145s
+epoch  14 | train loss 0.01286 (MSE 0.00315) | val PSNR 25.85 dB, LPIPS 0.2966 @ 10.0 dB SNR | 145s
+epoch  15 | train loss 0.01268 (MSE 0.00309) | val PSNR 25.85 dB, LPIPS 0.2951 @ 10.0 dB SNR | 145s
+epoch  16 | train loss 0.01268 (MSE 0.00310) | val PSNR 25.87 dB, LPIPS 0.2939 @ 10.0 dB SNR | 145s
+epoch  17 | train loss 0.01266 (MSE 0.00313) | val PSNR 25.91 dB, LPIPS 0.2931 @ 10.0 dB SNR | 145s
+epoch  18 | train loss 0.01257 (MSE 0.00307) | val PSNR 25.89 dB, LPIPS 0.2922 @ 10.0 dB SNR | 145s
+epoch  19 | train loss 0.01253 (MSE 0.00311) | val PSNR 25.95 dB, LPIPS 0.2908 @ 10.0 dB SNR | 145s
+epoch  20 | train loss 0.01250 (MSE 0.00310) | val PSNR 25.79 dB, LPIPS 0.2902 @ 10.0 dB SNR | 145s
+epoch  21 | train loss 0.01248 (MSE 0.00307) | val PSNR 25.99 dB, LPIPS 0.2888 @ 10.0 dB SNR | 145s
+epoch  22 | train loss 0.01247 (MSE 0.00311) | val PSNR 25.95 dB, LPIPS 0.2878 @ 10.0 dB SNR | 145s
+epoch  23 | train loss 0.01235 (MSE 0.00304) | val PSNR 26.02 dB, LPIPS 0.2878 @ 10.0 dB SNR | 145s
+epoch  24 | train loss 0.01240 (MSE 0.00306) | val PSNR 25.89 dB, LPIPS 0.2868 @ 10.0 dB SNR | 145s
+epoch  25 | train loss 0.01228 (MSE 0.00304) | val PSNR 26.00 dB, LPIPS 0.2859 @ 10.0 dB SNR | 145s
+done. saved the last-epoch model to /kaggle/working/semcom_outputs/runs/C_div2k_tune_p0.03_s0.01/last.pt
