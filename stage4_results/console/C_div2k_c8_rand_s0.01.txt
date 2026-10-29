@@ -1,0 +1,113 @@
+[div2k] train: 800 npy files already there
+[div2k] valid: 100 npy files already there
+div2k: 800 train images (train), 12800 crops per epoch, 400 iterations per epoch (batch 32)
+device=cuda | params=143,443 | bandwidth ratio k/n = 1/12
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Downloading: "https://download.pytorch.org/models/vgg16-397923af.pth" to /root/.cache/torch/hub/checkpoints/vgg16-397923af.pth
+  0%|          | 0.00/528M [00:00<?, ?B/s]  2%|▏         | 8.12M/528M [00:00<00:06, 84.8MB/s]  5%|▍         | 26.1M/528M [00:00<00:03, 146MB/s]   8%|▊         | 43.0M/528M [00:00<00:03, 160MB/s] 11%|█         | 58.4M/528M [00:00<00:03, 160MB/s] 14%|█▍        | 75.1M/528M [00:00<00:02, 165MB/s] 18%|█▊        | 92.6M/528M [00:00<00:02, 171MB/s] 21%|██        | 109M/528M [00:00<00:02, 167MB/s]  24%|██▍       | 127M/528M [00:00<00:02, 174MB/s] 28%|██▊       | 146M/528M [00:00<00:02, 180MB/s] 31%|███       | 164M/528M [00:01<00:02, 183MB/s] 35%|███▍      | 182M/528M [00:01<00:01, 186MB/s] 38%|███▊      | 200M/528M [00:01<00:01, 187MB/s] 41%|████▏     | 218M/528M [00:01<00:01, 185MB/s] 45%|████▍     | 236M/528M [00:01<00:01, 185MB/s] 48%|████▊     | 254M/528M [00:01<00:01, 187MB/s] 52%|█████▏    | 272M/528M [00:01<00:01, 187MB/s] 55%|█████▍    | 290M/528M [00:01<00:01, 186MB/s] 58%|█████▊    | 308M/528M [00:01<00:01, 186MB/s] 62%|██████▏   | 326M/528M [00:01<00:01, 187MB/s] 65%|██████▌   | 344M/528M [00:02<00:01, 188MB/s] 69%|██████▊   | 362M/528M [00:02<00:00, 188MB/s] 72%|███████▏  | 380M/528M [00:02<00:00, 187MB/s] 75%|███████▌  | 398M/528M [00:02<00:00, 187MB/s] 79%|███████▉  | 417M/528M [00:02<00:00, 190MB/s] 83%|████████▎ | 438M/528M [00:02<00:00, 198MB/s] 87%|████████▋ | 459M/528M [00:02<00:00, 204MB/s] 91%|█████████ | 480M/528M [00:02<00:00, 209MB/s] 95%|█████████▍| 501M/528M [00:02<00:00, 212MB/s] 99%|█████████▉| 522M/528M [00:02<00:00, 214MB/s]100%|██████████| 528M/528M [00:02<00:00, 187MB/s]
+Downloading: "https://download.pytorch.org/models/resnet50-0676ba61.pth" to /root/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth
+  0%|          | 0.00/97.8M [00:00<?, ?B/s]  8%|▊         | 8.12M/97.8M [00:00<00:01, 84.8MB/s] 28%|██▊       | 27.5M/97.8M [00:00<00:00, 154MB/s]  47%|████▋     | 45.8M/97.8M [00:00<00:00, 171MB/s] 65%|██████▌   | 63.8M/97.8M [00:00<00:00, 177MB/s] 84%|████████▎ | 81.8M/97.8M [00:00<00:00, 181MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 176MB/s]
+epoch   1 | train loss 0.04816 (MSE 0.02239) | val PSNR 21.11 dB, LPIPS 0.5984 @ 10.0 dB SNR | 143s
+epoch   2 | train loss 0.02767 (MSE 0.00788) | val PSNR 22.17 dB, LPIPS 0.4941 @ 10.0 dB SNR | 151s
+epoch   3 | train loss 0.02209 (MSE 0.00610) | val PSNR 23.40 dB, LPIPS 0.4164 @ 10.0 dB SNR | 151s
+epoch   4 | train loss 0.01857 (MSE 0.00494) | val PSNR 23.85 dB, LPIPS 0.3901 @ 10.0 dB SNR | 151s
+epoch   5 | train loss 0.01745 (MSE 0.00467) | val PSNR 23.62 dB, LPIPS 0.3784 @ 10.0 dB SNR | 151s
+epoch   6 | train loss 0.01678 (MSE 0.00447) | val PSNR 24.22 dB, LPIPS 0.3680 @ 10.0 dB SNR | 151s
+epoch   7 | train loss 0.01651 (MSE 0.00448) | val PSNR 24.33 dB, LPIPS 0.3584 @ 10.0 dB SNR | 151s
+epoch   8 | train loss 0.01606 (MSE 0.00430) | val PSNR 24.30 dB, LPIPS 0.3556 @ 10.0 dB SNR | 151s
+epoch   9 | train loss 0.01589 (MSE 0.00432) | val PSNR 24.24 dB, LPIPS 0.3551 @ 10.0 dB SNR | 151s
+epoch  10 | train loss 0.01546 (MSE 0.00411) | val PSNR 24.78 dB, LPIPS 0.3433 @ 10.0 dB SNR | 150s
+epoch  11 | train loss 0.01503 (MSE 0.00398) | val PSNR 24.71 dB, LPIPS 0.3350 @ 10.0 dB SNR | 151s
+epoch  12 | train loss 0.01469 (MSE 0.00389) | val PSNR 24.64 dB, LPIPS 0.3289 @ 10.0 dB SNR | 151s
+epoch  13 | train loss 0.01452 (MSE 0.00387) | val PSNR 24.74 dB, LPIPS 0.3155 @ 10.0 dB SNR | 151s
+epoch  14 | train loss 0.01404 (MSE 0.00367) | val PSNR 24.75 dB, LPIPS 0.3065 @ 10.0 dB SNR | 151s
+epoch  15 | train loss 0.01354 (MSE 0.00349) | val PSNR 25.42 dB, LPIPS 0.3004 @ 10.0 dB SNR | 151s
+epoch  16 | train loss 0.01342 (MSE 0.00348) | val PSNR 25.21 dB, LPIPS 0.2991 @ 10.0 dB SNR | 151s
+epoch  17 | train loss 0.01329 (MSE 0.00346) | val PSNR 25.05 dB, LPIPS 0.3067 @ 10.0 dB SNR | 151s
+epoch  18 | train loss 0.01313 (MSE 0.00337) | val PSNR 25.49 dB, LPIPS 0.2925 @ 10.0 dB SNR | 151s
+epoch  19 | train loss 0.01299 (MSE 0.00338) | val PSNR 25.35 dB, LPIPS 0.2908 @ 10.0 dB SNR | 150s
+epoch  20 | train loss 0.01281 (MSE 0.00329) | val PSNR 25.57 dB, LPIPS 0.2899 @ 10.0 dB SNR | 150s
+epoch  21 | train loss 0.01273 (MSE 0.00324) | val PSNR 25.94 dB, LPIPS 0.2854 @ 10.0 dB SNR | 151s
+epoch  22 | train loss 0.01272 (MSE 0.00332) | val PSNR 25.58 dB, LPIPS 0.2885 @ 10.0 dB SNR | 151s
+epoch  23 | train loss 0.01249 (MSE 0.00319) | val PSNR 25.27 dB, LPIPS 0.2856 @ 10.0 dB SNR | 151s
+epoch  24 | train loss 0.01259 (MSE 0.00325) | val PSNR 26.07 dB, LPIPS 0.2776 @ 10.0 dB SNR | 150s
+epoch  25 | train loss 0.01236 (MSE 0.00320) | val PSNR 26.00 dB, LPIPS 0.2767 @ 10.0 dB SNR | 150s
+epoch  26 | train loss 0.01222 (MSE 0.00313) | val PSNR 25.90 dB, LPIPS 0.2775 @ 10.0 dB SNR | 151s
+epoch  27 | train loss 0.01196 (MSE 0.00303) | val PSNR 26.02 dB, LPIPS 0.2693 @ 10.0 dB SNR | 151s
+epoch  28 | train loss 0.01191 (MSE 0.00307) | val PSNR 25.93 dB, LPIPS 0.2672 @ 10.0 dB SNR | 151s
+epoch  29 | train loss 0.01183 (MSE 0.00302) | val PSNR 26.36 dB, LPIPS 0.2582 @ 10.0 dB SNR | 151s
+epoch  30 | train loss 0.01175 (MSE 0.00301) | val PSNR 26.32 dB, LPIPS 0.2589 @ 10.0 dB SNR | 151s
+epoch  31 | train loss 0.01162 (MSE 0.00298) | val PSNR 26.46 dB, LPIPS 0.2548 @ 10.0 dB SNR | 151s
+epoch  32 | train loss 0.01146 (MSE 0.00293) | val PSNR 26.59 dB, LPIPS 0.2550 @ 10.0 dB SNR | 151s
+epoch  33 | train loss 0.01139 (MSE 0.00291) | val PSNR 26.52 dB, LPIPS 0.2521 @ 10.0 dB SNR | 151s
+epoch  34 | train loss 0.01130 (MSE 0.00283) | val PSNR 26.56 dB, LPIPS 0.2514 @ 10.0 dB SNR | 151s
+epoch  35 | train loss 0.01127 (MSE 0.00287) | val PSNR 26.20 dB, LPIPS 0.2497 @ 10.0 dB SNR | 151s
+epoch  36 | train loss 0.01121 (MSE 0.00281) | val PSNR 26.37 dB, LPIPS 0.2484 @ 10.0 dB SNR | 151s
+epoch  37 | train loss 0.01113 (MSE 0.00283) | val PSNR 26.28 dB, LPIPS 0.2490 @ 10.0 dB SNR | 151s
+epoch  38 | train loss 0.01121 (MSE 0.00288) | val PSNR 26.78 dB, LPIPS 0.2436 @ 10.0 dB SNR | 151s
+epoch  39 | train loss 0.01092 (MSE 0.00271) | val PSNR 26.45 dB, LPIPS 0.2430 @ 10.0 dB SNR | 151s
+epoch  40 | train loss 0.01099 (MSE 0.00280) | val PSNR 26.49 dB, LPIPS 0.2410 @ 10.0 dB SNR | 151s
+epoch  41 | train loss 0.01089 (MSE 0.00274) | val PSNR 26.32 dB, LPIPS 0.2446 @ 10.0 dB SNR | 151s
+epoch  42 | train loss 0.01092 (MSE 0.00280) | val PSNR 26.39 dB, LPIPS 0.2403 @ 10.0 dB SNR | 151s
+epoch  43 | train loss 0.01080 (MSE 0.00271) | val PSNR 26.43 dB, LPIPS 0.2384 @ 10.0 dB SNR | 151s
+epoch  44 | train loss 0.01070 (MSE 0.00267) | val PSNR 26.80 dB, LPIPS 0.2374 @ 10.0 dB SNR | 151s
+epoch  45 | train loss 0.01072 (MSE 0.00270) | val PSNR 26.61 dB, LPIPS 0.2390 @ 10.0 dB SNR | 151s
+epoch  46 | train loss 0.01063 (MSE 0.00266) | val PSNR 26.78 dB, LPIPS 0.2373 @ 10.0 dB SNR | 151s
+epoch  47 | train loss 0.01069 (MSE 0.00274) | val PSNR 26.95 dB, LPIPS 0.2335 @ 10.0 dB SNR | 151s
+epoch  48 | train loss 0.01044 (MSE 0.00260) | val PSNR 26.76 dB, LPIPS 0.2349 @ 10.0 dB SNR | 151s
+epoch  49 | train loss 0.01058 (MSE 0.00270) | val PSNR 26.84 dB, LPIPS 0.2355 @ 10.0 dB SNR | 151s
+epoch  50 | train loss 0.01059 (MSE 0.00270) | val PSNR 26.79 dB, LPIPS 0.2367 @ 10.0 dB SNR | 151s
+epoch  51 | train loss 0.00984 (MSE 0.00239) | val PSNR 27.31 dB, LPIPS 0.2232 @ 10.0 dB SNR | 150s
+epoch  52 | train loss 0.00970 (MSE 0.00234) | val PSNR 27.32 dB, LPIPS 0.2221 @ 10.0 dB SNR | 151s
+epoch  53 | train loss 0.00963 (MSE 0.00232) | val PSNR 27.36 dB, LPIPS 0.2213 @ 10.0 dB SNR | 151s
+epoch  54 | train loss 0.00969 (MSE 0.00236) | val PSNR 27.36 dB, LPIPS 0.2207 @ 10.0 dB SNR | 151s
+epoch  55 | train loss 0.00976 (MSE 0.00240) | val PSNR 27.39 dB, LPIPS 0.2200 @ 10.0 dB SNR | 151s
+epoch  56 | train loss 0.00955 (MSE 0.00230) | val PSNR 27.32 dB, LPIPS 0.2203 @ 10.0 dB SNR | 151s
+epoch  57 | train loss 0.00954 (MSE 0.00231) | val PSNR 27.35 dB, LPIPS 0.2202 @ 10.0 dB SNR | 151s
+epoch  58 | train loss 0.00964 (MSE 0.00236) | val PSNR 27.42 dB, LPIPS 0.2192 @ 10.0 dB SNR | 151s
+epoch  59 | train loss 0.00963 (MSE 0.00235) | val PSNR 27.34 dB, LPIPS 0.2193 @ 10.0 dB SNR | 151s
+epoch  60 | train loss 0.00958 (MSE 0.00235) | val PSNR 27.42 dB, LPIPS 0.2188 @ 10.0 dB SNR | 151s
+epoch  61 | train loss 0.00957 (MSE 0.00234) | val PSNR 27.40 dB, LPIPS 0.2187 @ 10.0 dB SNR | 151s
+epoch  62 | train loss 0.00955 (MSE 0.00234) | val PSNR 27.41 dB, LPIPS 0.2181 @ 10.0 dB SNR | 151s
+epoch  63 | train loss 0.00958 (MSE 0.00236) | val PSNR 27.42 dB, LPIPS 0.2178 @ 10.0 dB SNR | 150s
+epoch  64 | train loss 0.00958 (MSE 0.00234) | val PSNR 27.46 dB, LPIPS 0.2177 @ 10.0 dB SNR | 151s
+epoch  65 | train loss 0.00955 (MSE 0.00233) | val PSNR 27.41 dB, LPIPS 0.2176 @ 10.0 dB SNR | 150s
+epoch  66 | train loss 0.00959 (MSE 0.00237) | val PSNR 27.46 dB, LPIPS 0.2174 @ 10.0 dB SNR | 151s
+epoch  67 | train loss 0.00952 (MSE 0.00232) | val PSNR 27.45 dB, LPIPS 0.2174 @ 10.0 dB SNR | 151s
+epoch  68 | train loss 0.00951 (MSE 0.00233) | val PSNR 27.43 dB, LPIPS 0.2165 @ 10.0 dB SNR | 150s
+epoch  69 | train loss 0.00949 (MSE 0.00233) | val PSNR 27.37 dB, LPIPS 0.2171 @ 10.0 dB SNR | 151s
+epoch  70 | train loss 0.00948 (MSE 0.00234) | val PSNR 27.43 dB, LPIPS 0.2161 @ 10.0 dB SNR | 150s
+epoch  71 | train loss 0.00948 (MSE 0.00233) | val PSNR 27.37 dB, LPIPS 0.2169 @ 10.0 dB SNR | 151s
+epoch  72 | train loss 0.00948 (MSE 0.00232) | val PSNR 27.46 dB, LPIPS 0.2161 @ 10.0 dB SNR | 151s
+epoch  73 | train loss 0.00949 (MSE 0.00234) | val PSNR 27.43 dB, LPIPS 0.2156 @ 10.0 dB SNR | 151s
+epoch  74 | train loss 0.00943 (MSE 0.00231) | val PSNR 27.48 dB, LPIPS 0.2156 @ 10.0 dB SNR | 151s
+epoch  75 | train loss 0.00941 (MSE 0.00229) | val PSNR 27.48 dB, LPIPS 0.2157 @ 10.0 dB SNR | 151s
+epoch  76 | train loss 0.00945 (MSE 0.00232) | val PSNR 27.49 dB, LPIPS 0.2149 @ 10.0 dB SNR | 151s
+epoch  77 | train loss 0.00945 (MSE 0.00233) | val PSNR 27.44 dB, LPIPS 0.2153 @ 10.0 dB SNR | 151s
+epoch  78 | train loss 0.00946 (MSE 0.00235) | val PSNR 27.48 dB, LPIPS 0.2147 @ 10.0 dB SNR | 151s
+epoch  79 | train loss 0.00936 (MSE 0.00229) | val PSNR 27.43 dB, LPIPS 0.2143 @ 10.0 dB SNR | 151s
+epoch  80 | train loss 0.00941 (MSE 0.00231) | val PSNR 27.47 dB, LPIPS 0.2144 @ 10.0 dB SNR | 151s
+epoch  81 | train loss 0.00943 (MSE 0.00233) | val PSNR 27.49 dB, LPIPS 0.2147 @ 10.0 dB SNR | 151s
+epoch  82 | train loss 0.00945 (MSE 0.00233) | val PSNR 27.44 dB, LPIPS 0.2142 @ 10.0 dB SNR | 151s
+epoch  83 | train loss 0.00934 (MSE 0.00228) | val PSNR 27.50 dB, LPIPS 0.2142 @ 10.0 dB SNR | 150s
+epoch  84 | train loss 0.00943 (MSE 0.00233) | val PSNR 27.48 dB, LPIPS 0.2135 @ 10.0 dB SNR | 150s
+epoch  85 | train loss 0.00946 (MSE 0.00235) | val PSNR 27.48 dB, LPIPS 0.2137 @ 10.0 dB SNR | 151s
+epoch  86 | train loss 0.00932 (MSE 0.00228) | val PSNR 27.51 dB, LPIPS 0.2139 @ 10.0 dB SNR | 151s
+epoch  87 | train loss 0.00942 (MSE 0.00234) | val PSNR 27.50 dB, LPIPS 0.2130 @ 10.0 dB SNR | 151s
+epoch  88 | train loss 0.00934 (MSE 0.00227) | val PSNR 27.56 dB, LPIPS 0.2132 @ 10.0 dB SNR | 151s
+epoch  89 | train loss 0.00931 (MSE 0.00229) | val PSNR 27.56 dB, LPIPS 0.2124 @ 10.0 dB SNR | 151s
+epoch  90 | train loss 0.00933 (MSE 0.00229) | val PSNR 27.40 dB, LPIPS 0.2124 @ 10.0 dB SNR | 151s
+epoch  91 | train loss 0.00934 (MSE 0.00230) | val PSNR 27.53 dB, LPIPS 0.2124 @ 10.0 dB SNR | 151s
+epoch  92 | train loss 0.00939 (MSE 0.00231) | val PSNR 27.58 dB, LPIPS 0.2125 @ 10.0 dB SNR | 151s
+epoch  93 | train loss 0.00930 (MSE 0.00228) | val PSNR 27.58 dB, LPIPS 0.2116 @ 10.0 dB SNR | 150s
+epoch  94 | train loss 0.00933 (MSE 0.00230) | val PSNR 27.55 dB, LPIPS 0.2112 @ 10.0 dB SNR | 151s
+epoch  95 | train loss 0.00939 (MSE 0.00233) | val PSNR 27.56 dB, LPIPS 0.2116 @ 10.0 dB SNR | 151s
+epoch  96 | train loss 0.00929 (MSE 0.00228) | val PSNR 27.59 dB, LPIPS 0.2122 @ 10.0 dB SNR | 151s
+epoch  97 | train loss 0.00929 (MSE 0.00229) | val PSNR 27.55 dB, LPIPS 0.2112 @ 10.0 dB SNR | 151s
+epoch  98 | train loss 0.00928 (MSE 0.00228) | val PSNR 27.49 dB, LPIPS 0.2114 @ 10.0 dB SNR | 151s
+epoch  99 | train loss 0.00928 (MSE 0.00229) | val PSNR 27.61 dB, LPIPS 0.2106 @ 10.0 dB SNR | 151s
+epoch 100 | train loss 0.00931 (MSE 0.00229) | val PSNR 27.54 dB, LPIPS 0.2108 @ 10.0 dB SNR | 151s
+done. saved the last-epoch model to /kaggle/working/semcom_outputs/runs/C_div2k_c8_rand_s0.01/last.pt

@@ -1,0 +1,53 @@
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+  0%|          | 0.00/20.5M [00:00<?, ?B/s] 34%|███▎      | 6.88M/20.5M [00:00<00:00, 71.7MB/s]100%|██████████| 20.5M/20.5M [00:00<00:00, 128MB/s] 
+C_div2k_c8_rand_s0.01: c = 8, k = 98304 symbols for a 768x512 image, device cuda
+C_div2k_c8_rand_s0.01     test SNR   -5.0 dB | psnr 21.945 | ms_ssim 0.739 | lpips 0.497 | clip 0.705 | agree_effb0 34.167
+C_div2k_c8_rand_s0.01     test SNR   -2.5 dB | psnr 23.553 | ms_ssim 0.817 | lpips 0.425 | clip 0.803 | agree_effb0 44.167
+C_div2k_c8_rand_s0.01     test SNR   -1.0 dB | psnr 24.405 | ms_ssim 0.853 | lpips 0.383 | clip 0.850 | agree_effb0 50.000
+C_div2k_c8_rand_s0.01     test SNR   -0.5 dB | psnr 24.679 | ms_ssim 0.864 | lpips 0.370 | clip 0.861 | agree_effb0 55.833
+C_div2k_c8_rand_s0.01     test SNR    0.0 dB | psnr 24.934 | ms_ssim 0.873 | lpips 0.357 | clip 0.871 | agree_effb0 53.333
+C_div2k_c8_rand_s0.01     test SNR    0.5 dB | psnr 25.173 | ms_ssim 0.882 | lpips 0.345 | clip 0.883 | agree_effb0 58.333
+C_div2k_c8_rand_s0.01     test SNR    1.0 dB | psnr 25.404 | ms_ssim 0.890 | lpips 0.333 | clip 0.894 | agree_effb0 63.750
+C_div2k_c8_rand_s0.01     test SNR    1.5 dB | psnr 25.629 | ms_ssim 0.898 | lpips 0.321 | clip 0.903 | agree_effb0 64.583
+C_div2k_c8_rand_s0.01     test SNR    2.0 dB | psnr 25.840 | ms_ssim 0.905 | lpips 0.311 | clip 0.911 | agree_effb0 65.833
+C_div2k_c8_rand_s0.01     test SNR    2.5 dB | psnr 26.034 | ms_ssim 0.911 | lpips 0.301 | clip 0.918 | agree_effb0 66.250
+C_div2k_c8_rand_s0.01     test SNR    3.0 dB | psnr 26.221 | ms_ssim 0.917 | lpips 0.291 | clip 0.925 | agree_effb0 66.667
+C_div2k_c8_rand_s0.01     test SNR    3.5 dB | psnr 26.392 | ms_ssim 0.922 | lpips 0.282 | clip 0.931 | agree_effb0 71.250
+C_div2k_c8_rand_s0.01     test SNR    4.0 dB | psnr 26.553 | ms_ssim 0.927 | lpips 0.274 | clip 0.936 | agree_effb0 67.917
+C_div2k_c8_rand_s0.01     test SNR    4.5 dB | psnr 26.700 | ms_ssim 0.932 | lpips 0.266 | clip 0.940 | agree_effb0 68.333
+C_div2k_c8_rand_s0.01     test SNR    5.0 dB | psnr 26.844 | ms_ssim 0.936 | lpips 0.259 | clip 0.944 | agree_effb0 73.333
+C_div2k_c8_rand_s0.01     test SNR    5.5 dB | psnr 26.973 | ms_ssim 0.939 | lpips 0.253 | clip 0.948 | agree_effb0 72.083
+C_div2k_c8_rand_s0.01     test SNR    6.0 dB | psnr 27.094 | ms_ssim 0.943 | lpips 0.247 | clip 0.951 | agree_effb0 75.833
+C_div2k_c8_rand_s0.01     test SNR    6.5 dB | psnr 27.205 | ms_ssim 0.946 | lpips 0.242 | clip 0.955 | agree_effb0 77.917
+C_div2k_c8_rand_s0.01     test SNR    7.0 dB | psnr 27.309 | ms_ssim 0.948 | lpips 0.237 | clip 0.957 | agree_effb0 75.417
+C_div2k_c8_rand_s0.01     test SNR    7.5 dB | psnr 27.398 | ms_ssim 0.951 | lpips 0.232 | clip 0.960 | agree_effb0 78.750
+C_div2k_c8_rand_s0.01     test SNR    8.0 dB | psnr 27.485 | ms_ssim 0.953 | lpips 0.228 | clip 0.963 | agree_effb0 77.917
+C_div2k_c8_rand_s0.01     test SNR    8.5 dB | psnr 27.568 | ms_ssim 0.955 | lpips 0.225 | clip 0.964 | agree_effb0 79.583
+C_div2k_c8_rand_s0.01     test SNR    9.0 dB | psnr 27.635 | ms_ssim 0.957 | lpips 0.221 | clip 0.967 | agree_effb0 79.167
+C_div2k_c8_rand_s0.01     test SNR    9.5 dB | psnr 27.703 | ms_ssim 0.958 | lpips 0.218 | clip 0.968 | agree_effb0 79.167
+C_div2k_c8_rand_s0.01     test SNR   10.0 dB | psnr 27.759 | ms_ssim 0.960 | lpips 0.215 | clip 0.970 | agree_effb0 79.167
+C_div2k_c8_rand_s0.01     test SNR   10.5 dB | psnr 27.811 | ms_ssim 0.961 | lpips 0.213 | clip 0.971 | agree_effb0 79.583
+C_div2k_c8_rand_s0.01     test SNR   11.0 dB | psnr 27.860 | ms_ssim 0.962 | lpips 0.211 | clip 0.972 | agree_effb0 77.500
+C_div2k_c8_rand_s0.01     test SNR   11.5 dB | psnr 27.905 | ms_ssim 0.963 | lpips 0.209 | clip 0.973 | agree_effb0 80.417
+C_div2k_c8_rand_s0.01     test SNR   12.0 dB | psnr 27.943 | ms_ssim 0.964 | lpips 0.207 | clip 0.975 | agree_effb0 80.000
+C_div2k_c8_rand_s0.01     test SNR   12.5 dB | psnr 27.976 | ms_ssim 0.965 | lpips 0.205 | clip 0.975 | agree_effb0 81.250
+C_div2k_c8_rand_s0.01     test SNR   13.0 dB | psnr 28.008 | ms_ssim 0.966 | lpips 0.204 | clip 0.976 | agree_effb0 79.167
+C_div2k_c8_rand_s0.01     test SNR   13.5 dB | psnr 28.036 | ms_ssim 0.966 | lpips 0.202 | clip 0.977 | agree_effb0 80.833
+C_div2k_c8_rand_s0.01     test SNR   14.0 dB | psnr 28.062 | ms_ssim 0.967 | lpips 0.201 | clip 0.978 | agree_effb0 80.000
+C_div2k_c8_rand_s0.01     test SNR   14.5 dB | psnr 28.084 | ms_ssim 0.968 | lpips 0.200 | clip 0.978 | agree_effb0 79.167
+C_div2k_c8_rand_s0.01     test SNR   15.0 dB | psnr 28.104 | ms_ssim 0.968 | lpips 0.199 | clip 0.979 | agree_effb0 79.583
+C_div2k_c8_rand_s0.01     test SNR   15.5 dB | psnr 28.124 | ms_ssim 0.969 | lpips 0.198 | clip 0.980 | agree_effb0 80.417
+C_div2k_c8_rand_s0.01     test SNR   16.0 dB | psnr 28.138 | ms_ssim 0.969 | lpips 0.198 | clip 0.980 | agree_effb0 79.167
+C_div2k_c8_rand_s0.01     test SNR   16.5 dB | psnr 28.154 | ms_ssim 0.969 | lpips 0.197 | clip 0.981 | agree_effb0 80.417
+C_div2k_c8_rand_s0.01     test SNR   17.0 dB | psnr 28.167 | ms_ssim 0.970 | lpips 0.196 | clip 0.981 | agree_effb0 79.583
+C_div2k_c8_rand_s0.01     test SNR   17.5 dB | psnr 28.178 | ms_ssim 0.970 | lpips 0.196 | clip 0.981 | agree_effb0 79.583
+C_div2k_c8_rand_s0.01     test SNR   20.0 dB | psnr 28.221 | ms_ssim 0.971 | lpips 0.194 | clip 0.983 | agree_effb0 81.250
+C_div2k_c8_rand_s0.01     test SNR   22.5 dB | psnr 28.244 | ms_ssim 0.972 | lpips 0.193 | clip 0.984 | agree_effb0 79.167
+C_div2k_c8_rand_s0.01     test SNR   25.0 dB | psnr 28.259 | ms_ssim 0.972 | lpips 0.192 | clip 0.984 | agree_effb0 78.750
+saved 215 rows to /kaggle/working/semcom_outputs/results/kodak_C_s0.01.csv
