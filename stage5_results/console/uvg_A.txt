@@ -1,0 +1,312 @@
+180 frames of 3 clips, c = 8, k = 36864 symbols per frame, device cuda
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+A-ideal  SNR   -5.0 dB | psnr  20.10 | tpsnr  26.76 | intact 120/180 corrupted 0/180 lost 60/180
+A-ideal  SNR   -2.5 dB | psnr  26.49 | tpsnr  28.77 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   -1.0 dB | psnr  28.59 | tpsnr  29.96 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   -0.5 dB | psnr  29.07 | tpsnr  30.27 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    0.0 dB | psnr  29.47 | tpsnr  30.49 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    0.5 dB | psnr  30.00 | tpsnr  30.76 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    1.0 dB | psnr  30.35 | tpsnr  31.03 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    1.5 dB | psnr  30.70 | tpsnr  31.20 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    2.0 dB | psnr  31.07 | tpsnr  31.47 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    2.5 dB | psnr  31.44 | tpsnr  31.70 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    3.0 dB | psnr  31.74 | tpsnr  31.97 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    3.5 dB | psnr  32.08 | tpsnr  32.19 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    4.0 dB | psnr  32.36 | tpsnr  32.35 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    4.5 dB | psnr  32.62 | tpsnr  32.56 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    5.0 dB | psnr  32.81 | tpsnr  32.71 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    5.5 dB | psnr  33.08 | tpsnr  32.90 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    6.0 dB | psnr  33.31 | tpsnr  33.09 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    6.5 dB | psnr  33.51 | tpsnr  33.23 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    7.0 dB | psnr  33.71 | tpsnr  33.40 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    7.5 dB | psnr  33.90 | tpsnr  33.54 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    8.0 dB | psnr  34.08 | tpsnr  33.68 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    8.5 dB | psnr  34.25 | tpsnr  33.83 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    9.0 dB | psnr  34.41 | tpsnr  33.95 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR    9.5 dB | psnr  34.56 | tpsnr  34.08 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   10.0 dB | psnr  34.73 | tpsnr  34.21 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   10.5 dB | psnr  34.87 | tpsnr  34.33 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   11.0 dB | psnr  35.01 | tpsnr  34.42 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   11.5 dB | psnr  35.15 | tpsnr  34.54 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   12.0 dB | psnr  35.29 | tpsnr  34.66 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   12.5 dB | psnr  35.42 | tpsnr  34.77 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   13.0 dB | psnr  35.53 | tpsnr  34.85 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   13.5 dB | psnr  35.67 | tpsnr  34.96 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   14.0 dB | psnr  35.79 | tpsnr  35.05 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   14.5 dB | psnr  35.91 | tpsnr  35.16 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   15.0 dB | psnr  36.04 | tpsnr  35.26 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   15.5 dB | psnr  36.15 | tpsnr  35.36 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   16.0 dB | psnr  36.24 | tpsnr  35.43 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   16.5 dB | psnr  36.37 | tpsnr  35.54 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   17.0 dB | psnr  36.44 | tpsnr  35.59 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   17.5 dB | psnr  36.56 | tpsnr  35.70 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   20.0 dB | psnr  37.06 | tpsnr  36.10 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   22.5 dB | psnr  37.47 | tpsnr  36.46 | intact 180/180 corrupted 0/180 lost 0/180
+A-ideal  SNR   25.0 dB | psnr  37.85 | tpsnr  36.80 | intact 180/180 corrupted 0/180 lost 0/180
+A-QPSK-1/2       SNR   -5.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-1/2       SNR   -2.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-1/2       SNR   -1.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-1/2       SNR   -0.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-1/2       SNR    0.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-1/2       SNR    0.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-1/2       SNR    1.0 dB | psnr  11.03 | tpsnr  21.11 | intact 0/360 corrupted 82/360 lost 278/360
+A-QPSK-1/2       SNR    1.5 dB | psnr  29.35 | tpsnr  30.21 | intact 356/360 corrupted 3/360 lost 1/360
+A-QPSK-1/2       SNR    2.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    2.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    3.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    3.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    4.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    4.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    5.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    5.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    6.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    6.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    7.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    7.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    8.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    8.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    9.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR    9.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   10.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   10.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   11.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   11.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   12.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   12.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   13.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   13.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   14.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   14.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   15.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   15.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   16.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   16.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   17.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   17.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   20.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   22.5 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-1/2       SNR   25.0 dB | psnr  29.47 | tpsnr  30.49 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   -5.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-3/4       SNR   -2.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-3/4       SNR   -1.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-3/4       SNR   -0.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-3/4       SNR    0.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-3/4       SNR    0.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-3/4       SNR    1.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-3/4       SNR    1.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-3/4       SNR    2.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-3/4       SNR    2.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-3/4       SNR    3.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-QPSK-3/4       SNR    3.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+/usr/local/lib/python3.13/dist-packages/PIL/Image.py:3593: DecompressionBombWarning: Image size (145113088 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+A-QPSK-3/4       SNR    4.0 dB | psnr  11.24 | tpsnr  23.90 | intact 0/360 corrupted 54/360 lost 306/360
+A-QPSK-3/4       SNR    4.5 dB | psnr  31.19 | tpsnr  31.12 | intact 354/360 corrupted 5/360 lost 1/360
+A-QPSK-3/4       SNR    5.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR    5.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR    6.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR    6.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR    7.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR    7.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR    8.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR    8.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR    9.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR    9.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   10.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   10.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   11.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   11.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   12.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   12.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   13.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   13.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   14.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   14.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   15.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   15.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   16.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   16.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   17.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   17.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   20.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   22.5 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-QPSK-3/4       SNR   25.0 dB | psnr  31.52 | tpsnr  31.69 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   -5.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR   -2.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR   -1.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR   -0.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    0.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    0.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    1.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    1.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    2.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    2.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    3.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    3.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    4.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    4.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    5.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    5.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-1/2      SNR    6.0 dB | psnr  11.72 | tpsnr  28.44 | intact 0/360 corrupted 9/360 lost 351/360
+A-16QAM-1/2      SNR    6.5 dB | psnr  25.72 | tpsnr  21.13 | intact 178/360 corrupted 169/360 lost 13/360
+A-16QAM-1/2      SNR    7.0 dB | psnr  32.68 | tpsnr  32.58 | intact 359/360 corrupted 1/360 lost 0/360
+A-16QAM-1/2      SNR    7.5 dB | psnr  32.65 | tpsnr  32.52 | intact 359/360 corrupted 1/360 lost 0/360
+A-16QAM-1/2      SNR    8.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR    8.5 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR    9.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR    9.5 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   10.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   10.5 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   11.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   11.5 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   12.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   12.5 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   13.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   13.5 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   14.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   14.5 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   15.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   15.5 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   16.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   16.5 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   17.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   17.5 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   20.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   22.5 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-1/2      SNR   25.0 dB | psnr  32.72 | tpsnr  32.66 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   -5.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR   -2.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR   -1.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR   -0.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    0.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    0.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    1.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    1.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    2.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    2.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    3.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    3.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    4.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    4.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    5.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    5.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    6.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    6.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    7.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    7.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    8.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    8.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    9.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR    9.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-16QAM-3/4      SNR   10.0 dB | psnr  11.62 | tpsnr  27.78 | intact 0/360 corrupted 16/360 lost 344/360
+A-16QAM-3/4      SNR   10.5 dB | psnr  31.77 | tpsnr  29.26 | intact 264/360 corrupted 87/360 lost 9/360
+A-16QAM-3/4      SNR   11.0 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   11.5 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   12.0 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   12.5 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   13.0 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   13.5 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   14.0 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   14.5 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   15.0 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   15.5 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   16.0 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   16.5 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   17.0 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   17.5 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   20.0 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   22.5 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-16QAM-3/4      SNR   25.0 dB | psnr  34.23 | tpsnr  33.81 | intact 360/360 corrupted 0/360 lost 0/360
+A-64QAM-2/3      SNR   -5.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR   -2.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR   -1.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR   -0.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    0.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    0.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    1.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    1.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    2.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    2.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    3.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    3.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    4.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    4.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    5.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    5.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    6.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    6.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    7.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    7.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    8.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    8.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    9.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR    9.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR   10.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR   10.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR   11.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR   11.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR   12.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR   12.5 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR   13.0 dB | psnr  11.81 | tpsnr  29.37 | intact 0/360 corrupted 0/360 lost 360/360
+A-64QAM-2/3      SNR   13.5 dB | psnr  11.77 | tpsnr  28.86 | intact 0/360 corrupted 4/360 lost 356/360
+A-64QAM-2/3      SNR   14.0 dB | psnr  26.60 | tpsnr  21.70 | intact 96/360 corrupted 209/360 lost 55/360
+A-64QAM-2/3      SNR   14.5 dB | psnr  35.02 | tpsnr  34.25 | intact 344/360 corrupted 15/360 lost 1/360
+A-64QAM-2/3      SNR   15.0 dB | psnr  35.22 | tpsnr  34.60 | intact 360/360 corrupted 0/360 lost 0/360
+A-64QAM-2/3      SNR   15.5 dB | psnr  35.22 | tpsnr  34.60 | intact 360/360 corrupted 0/360 lost 0/360
+A-64QAM-2/3      SNR   16.0 dB | psnr  35.22 | tpsnr  34.60 | intact 360/360 corrupted 0/360 lost 0/360
+A-64QAM-2/3      SNR   16.5 dB | psnr  35.22 | tpsnr  34.60 | intact 360/360 corrupted 0/360 lost 0/360
+A-64QAM-2/3      SNR   17.0 dB | psnr  35.22 | tpsnr  34.60 | intact 360/360 corrupted 0/360 lost 0/360
+A-64QAM-2/3      SNR   17.5 dB | psnr  35.22 | tpsnr  34.60 | intact 360/360 corrupted 0/360 lost 0/360
+A-64QAM-2/3      SNR   20.0 dB | psnr  35.22 | tpsnr  34.60 | intact 360/360 corrupted 0/360 lost 0/360
+A-64QAM-2/3      SNR   22.5 dB | psnr  35.22 | tpsnr  34.60 | intact 360/360 corrupted 0/360 lost 0/360
+A-64QAM-2/3      SNR   25.0 dB | psnr  35.22 | tpsnr  34.60 | intact 360/360 corrupted 0/360 lost 0/360
+A-practical-best SNR   -5.0 dB | best MCS QPSK-1/2 | psnr  11.81
+A-practical-best SNR   -2.5 dB | best MCS QPSK-1/2 | psnr  11.81
+A-practical-best SNR   -1.0 dB | best MCS QPSK-1/2 | psnr  11.81
+A-practical-best SNR   -0.5 dB | best MCS QPSK-1/2 | psnr  11.81
+A-practical-best SNR    0.0 dB | best MCS QPSK-1/2 | psnr  11.81
+A-practical-best SNR    0.5 dB | best MCS QPSK-1/2 | psnr  11.81
+A-practical-best SNR    1.0 dB | best MCS QPSK-3/4 | psnr  11.81
+A-practical-best SNR    1.5 dB | best MCS QPSK-1/2 | psnr  29.35
+A-practical-best SNR    2.0 dB | best MCS QPSK-1/2 | psnr  29.47
+A-practical-best SNR    2.5 dB | best MCS QPSK-1/2 | psnr  29.47
+A-practical-best SNR    3.0 dB | best MCS QPSK-1/2 | psnr  29.47
+A-practical-best SNR    3.5 dB | best MCS QPSK-1/2 | psnr  29.47
+A-practical-best SNR    4.0 dB | best MCS QPSK-1/2 | psnr  29.47
+A-practical-best SNR    4.5 dB | best MCS QPSK-3/4 | psnr  31.19
+A-practical-best SNR    5.0 dB | best MCS QPSK-3/4 | psnr  31.52
+A-practical-best SNR    5.5 dB | best MCS QPSK-3/4 | psnr  31.52
+A-practical-best SNR    6.0 dB | best MCS QPSK-3/4 | psnr  31.52
+A-practical-best SNR    6.5 dB | best MCS QPSK-3/4 | psnr  31.52
+A-practical-best SNR    7.0 dB | best MCS 16QAM-1/2 | psnr  32.68
+A-practical-best SNR    7.5 dB | best MCS 16QAM-1/2 | psnr  32.65
+A-practical-best SNR    8.0 dB | best MCS 16QAM-1/2 | psnr  32.72
+A-practical-best SNR    8.5 dB | best MCS 16QAM-1/2 | psnr  32.72
+A-practical-best SNR    9.0 dB | best MCS 16QAM-1/2 | psnr  32.72
+A-practical-best SNR    9.5 dB | best MCS 16QAM-1/2 | psnr  32.72
+A-practical-best SNR   10.0 dB | best MCS 16QAM-1/2 | psnr  32.72
+A-practical-best SNR   10.5 dB | best MCS 16QAM-1/2 | psnr  32.72
+A-practical-best SNR   11.0 dB | best MCS 16QAM-3/4 | psnr  34.23
+A-practical-best SNR   11.5 dB | best MCS 16QAM-3/4 | psnr  34.23
+A-practical-best SNR   12.0 dB | best MCS 16QAM-3/4 | psnr  34.23
+A-practical-best SNR   12.5 dB | best MCS 16QAM-3/4 | psnr  34.23
+A-practical-best SNR   13.0 dB | best MCS 16QAM-3/4 | psnr  34.23
+A-practical-best SNR   13.5 dB | best MCS 16QAM-3/4 | psnr  34.23
+A-practical-best SNR   14.0 dB | best MCS 16QAM-3/4 | psnr  34.23
+A-practical-best SNR   14.5 dB | best MCS 64QAM-2/3 | psnr  35.02
+A-practical-best SNR   15.0 dB | best MCS 64QAM-2/3 | psnr  35.22
+A-practical-best SNR   15.5 dB | best MCS 64QAM-2/3 | psnr  35.22
+A-practical-best SNR   16.0 dB | best MCS 64QAM-2/3 | psnr  35.22
+A-practical-best SNR   16.5 dB | best MCS 64QAM-2/3 | psnr  35.22
+A-practical-best SNR   17.0 dB | best MCS 64QAM-2/3 | psnr  35.22
+A-practical-best SNR   17.5 dB | best MCS 64QAM-2/3 | psnr  35.22
+A-practical-best SNR   20.0 dB | best MCS 64QAM-2/3 | psnr  35.22
+A-practical-best SNR   22.5 dB | best MCS 64QAM-2/3 | psnr  35.22
+A-practical-best SNR   25.0 dB | best MCS 64QAM-2/3 | psnr  35.22
+saved 10879 rows to /kaggle/working/semcom_outputs/results/uvg_A.csv
+saved 84084 rows to /kaggle/working/semcom_outputs/results/uvg_A_frames.csv
