@@ -1,0 +1,10 @@
+torch
+torchvision
+pytorch-msssim
+numpy
+pandas
+matplotlib
+lpips
+open_clip_torch
+sionna-no-rt==2.2.0
+py7zr
