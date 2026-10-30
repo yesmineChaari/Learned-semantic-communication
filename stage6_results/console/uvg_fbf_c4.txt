@@ -1,0 +1,15 @@
+180 frames of 3 clips, c = 4, k = 18432 symbols per frame, device cuda
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+  0%|          | 0.00/20.5M [00:00<?, ?B/s] 37%|███▋      | 7.50M/20.5M [00:00<00:00, 78.5MB/s]100%|██████████| 20.5M/20.5M [00:00<00:00, 127MB/s] 
+B_div2k_c4_rand           test SNR    0.0 dB | psnr 26.466 | ms_ssim 0.861 | lpips 0.473 | clip 0.696 | agree_effb0 2.222 | tpsnr 24.792
+B_div2k_c4_rand           test SNR    5.0 dB | psnr 29.206 | ms_ssim 0.928 | lpips 0.377 | clip 0.823 | agree_effb0 30.000 | tpsnr 28.281
+B_div2k_c4_rand           test SNR   10.0 dB | psnr 30.980 | ms_ssim 0.956 | lpips 0.300 | clip 0.894 | agree_effb0 50.556 | tpsnr 31.019
+B_div2k_c4_rand           test SNR   20.0 dB | psnr 32.281 | ms_ssim 0.973 | lpips 0.231 | clip 0.934 | agree_effb0 53.889 | tpsnr 34.070
+saved 96 rows to /kaggle/working/semcom_outputs/results/uvg_fbf_c4.csv
+saved 6462 rows to /kaggle/working/semcom_outputs/results/uvg_fbf_c4_frames.csv

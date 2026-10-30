@@ -1,0 +1,13 @@
+180 frames of 3 clips, c = 2, k = 9216 symbols per frame, device cuda
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+B_div2k_c2_rand           test SNR    0.0 dB | psnr 23.845 | ms_ssim 0.798 | lpips 0.529 | clip 0.558 | agree_effb0 0.000 | tpsnr 22.404
+B_div2k_c2_rand           test SNR    5.0 dB | psnr 26.306 | ms_ssim 0.884 | lpips 0.446 | clip 0.699 | agree_effb0 25.556 | tpsnr 25.773
+B_div2k_c2_rand           test SNR   10.0 dB | psnr 27.831 | ms_ssim 0.924 | lpips 0.388 | clip 0.775 | agree_effb0 50.278 | tpsnr 28.869
+B_div2k_c2_rand           test SNR   20.0 dB | psnr 28.838 | ms_ssim 0.944 | lpips 0.351 | clip 0.816 | agree_effb0 59.167 | tpsnr 32.280
+saved 96 rows to /kaggle/working/semcom_outputs/results/uvg_fbf_c2.csv
+saved 6462 rows to /kaggle/working/semcom_outputs/results/uvg_fbf_c2_frames.csv
