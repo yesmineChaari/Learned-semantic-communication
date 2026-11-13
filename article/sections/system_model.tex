@@ -1,0 +1,158 @@
+\section{System Model and Proposed Approach}
+\label{sec:system}
+
+We compare three ways of sending an image or a video frame over a noisy channel under one common transmission budget (Fig.~\ref{fig:systems}): a separated scheme (A), a DeepJSCC trained for pixel fidelity (B), and the same DeepJSCC trained with a perceptual and semantic loss (C). A temporal extension of B and C is added for video.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{F0_systems}
+\caption{The three systems compared under the same budget of $k$ complex channel symbols and the same seeded AWGN. A: JPEG, 5G NR LDPC and QAM (A-ideal replaces the LDPC and QAM link by an error-free pipe of $k\log_2(1+\mathrm{SNR})$ bits). B and C: one pair of encoder and decoder trained end to end through the channel, differing only in the training loss.}
+\label{fig:systems}
+\end{figure*}
+
+\subsection{Channel model and fair-comparison constraints}
+\label{sec:system:channel}
+
+Let $\mathbf{x}\in[0,1]^{3\times H\times W}$ be an image, which carries $n=3HW$ source values. An encoder outputs a real tensor $\mathbf{z}\in\mathbb{R}^{2k}$, read as $k$ complex symbols by pairing consecutive values as (real, imaginary). The transmitter power constraint is enforced by the normalization
+\begin{equation}
+\mathbf{s}=\sqrt{k}\,\frac{\mathbf{z}}{\lVert\mathbf{z}\rVert_2},\qquad \frac{1}{k}\lVert\mathbf{s}\rVert_2^2=1,
+\label{eq:power}
+\end{equation}
+so that the average power per complex symbol is $1$ for every image. The channel is additive white Gaussian noise,
+\begin{equation}
+\mathbf{y}=\mathbf{s}+\mathbf{w},\quad \mathbf{w}\sim\mathcal{CN}(\mathbf{0},N_0\mathbf{I}_k),\quad N_0=10^{-\mathrm{SNR}_{\mathrm{dB}}/10},
+\label{eq:awgn}
+\end{equation}
+that is, a noise variance $1/\mathrm{SNR}$ per complex symbol and $1/(2\,\mathrm{SNR})$ per real dimension. The bandwidth ratio is
+\begin{equation}
+\rho=\frac{k}{n}=\frac{c}{96}
+\label{eq:ratio}
+\end{equation}
+for the DeepJSCC architecture of Section~\ref{sec:system:B}, where $c$ is the number of latent channels of the encoder output (stride $4$ gives $k=cHW/32$).
+
+All systems use the same $k$ for a given image size, and the noise realization is the same: for repeat $r$ and SNR value, the generator is seeded with $1000\,r+\lfloor 10\,\mathrm{SNR}\rfloor$ in every evaluation. This isolates the coding scheme: any difference in quality between systems then comes from how the $k$ symbols are used, not from a larger budget, a different power, or a luckier noise draw.
+
+\subsection{System A: separated scheme}
+\label{sec:system:A}
+
+A follows the classical layered design: a source code (JPEG) produces a bitstream, a channel code (5G NR LDPC~\cite{3gpp38212}) protects it, and QAM maps the coded bits to the $k$ symbols. It is the baseline that learned joint coding must beat, so we give it two forms.
+
+\emph{A-ideal} replaces the physical layer by the capacity of the complex AWGN channel~\cite{shannon1948} used $k$ times:
+\begin{equation}
+B_{\mathrm{ideal}}=\big\lfloor k\log_2(1+\mathrm{SNR})\big\rfloor\ \text{bits}.
+\label{eq:budget_ideal}
+\end{equation}
+The image is JPEG-coded at the highest quality $q\in\{1,\dots,100\}$ whose file size is at most $B_{\mathrm{ideal}}$ and is received without error. If no quality fits, the image is lost. Since it assumes infinite block length, a capacity-achieving code, and a transmitter that knows the SNR, A-ideal upper-bounds every separated scheme built on this JPEG, which makes any gain of B or C over it conservative.
+
+\emph{A-practical} is an implementable link. Five modulation and coding schemes (MCS) are used: QPSK 1/2, QPSK 3/4, 16-QAM 1/2, 16-QAM 3/4 and 64-QAM 2/3. With $M=2^m$ the constellation size, $R$ the code rate and codewords of $N=6144$ coded bits, the image uses exactly $k$ symbols, that is $km/N$ codewords, and the payload budget is
+\begin{equation}
+B_{\mathrm{MCS}}=k\,m\,R\ \text{bits}.
+\label{eq:budget_practical}
+\end{equation}
+The JPEG of highest fitting quality is zero-padded to $B_{\mathrm{MCS}}$ bits, so every image occupies exactly $k$ symbols (the same cost as B and C). The receiver is assumed to know the JPEG length, which is not charged. It demaps with a soft APP demapper producing log-likelihood ratios, then decodes with belief propagation (20 iterations), all implemented with Sionna~\cite{hoydis2022sionna}. A JPEG that cannot be decoded, or that does not fit even at quality $1$, is replaced by the constant image of the per-channel mean of the dataset, so that a failure is scored rather than skipped. The curve ``best MCS per SNR'' keeps the MCS with the highest mean PSNR at each SNR, which requires the transmitter to know the SNR, an advantage that B and C trained over a range of SNR do not have.
+
+A is not run on CIFAR-10. At $k=256$ ($c=8$, $\rho=1/12$) and $10$~dB, Eq.~\eqref{eq:budget_ideal} gives $\lfloor 256\log_2 11\rfloor=885$ bits, about $110$ bytes, which is smaller than a JPEG header alone, so no image could be sent even by an ideal scheme. This is a first, concrete cliff of separated coding at very low budgets.
+
+\subsection{System B: syntactic DeepJSCC}
+\label{sec:system:B}
+
+B is the DeepJSCC of Bourtsoulatze et al.~\cite{bourtsoulatze2019deepjscc} (Fig.~\ref{fig:encoder}). The encoder $E$ has five $5\times5$ convolutions, with stride $2$ in the first two layers and PReLU activations~\cite{he2015prelu} everywhere except the last layer, which is linear because its outputs are the channel symbols (Eq.~\eqref{eq:power}). The decoder $D$ mirrors it with transposed convolutions and ends with a sigmoid so that $\hat{\mathbf{x}}\in[0,1]$. At $c=8$ the model has $143{,}443$ parameters. It is fully convolutional, so one trained model serves $128\times128$ training crops, $768\times512$ Kodak images and $512\times288$ video frames; $k$ then scales with the image area, and the ratio $\rho$ stays fixed. This avoids one model per resolution and keeps the budget comparison with A exact.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{F0_encoder}
+\caption{DeepJSCC encoder and decoder (B and C share them). The encoder output is power-normalized and read as $k$ complex symbols; the channel is differentiable, so gradients flow from the decoder to the encoder.}
+\label{fig:encoder}
+\end{figure}
+
+The end-to-end map is $\hat{\mathbf{x}}=D\big(\mathbf{s}+\mathbf{w}\big)$ with $\mathbf{s}$ from Eq.~\eqref{eq:power} applied to $E(\mathbf{x})$. The channel layer of Eq.~\eqref{eq:awgn} sits between $E$ and $D$ and is differentiable (additive noise), so training is end to end. The training SNR is either fixed or drawn uniformly per image in $[0,20]$~dB, the latter so that one model works over a range of SNR without knowing it. The loss is the pixel error,
+\begin{equation}
+\mathcal{L}_B=\frac{1}{n}\lVert\mathbf{x}-\hat{\mathbf{x}}\rVert_2^2 .
+\label{eq:lossB}
+\end{equation}
+Minimizing it maximizes PSNR, so B is the technical-level optimum in the sense of Weaver~\cite{weaver1949}.
+
+\subsection{System C: semantic DeepJSCC}
+\label{sec:system:C}
+
+C is the same network, optimizer, data, training SNR and number of epochs as B; only the loss changes:
+\begin{equation}
+\mathcal{L}_C=\mathrm{MSE}(\mathbf{x},\hat{\mathbf{x}})+\lambda_p\,\mathrm{LPIPS}_{\mathrm{VGG}}(\mathbf{x},\hat{\mathbf{x}})+\lambda_s\,\mathcal{L}_{\mathrm{sem}} .
+\label{eq:lossC}
+\end{equation}
+Sharing everything else is what lets us attribute any difference to the loss. LPIPS~\cite{zhang2018lpips} uses frozen VGG features~\cite{simonyan2015vgg} and gives a distance closer to human judgment than MSE. The semantic term depends on the data. On CIFAR-10, where labels exist,
+\begin{equation}
+\mathcal{L}_{\mathrm{sem}}=\mathrm{CE}\big(h_1(\hat{\mathbf{x}}),y\big),
+\label{eq:sem_ce}
+\end{equation}
+with $h_1$ a frozen ResNet-18~\cite{he2016resnet} classifier and $y$ the true label, so that reconstructions stay recognizable. On DIV2K~\cite{agustsson2017div2k}, which has no labels, we match deep features instead:
+\begin{equation}
+\mathcal{L}_{\mathrm{sem}}=1-\frac{f(\mathbf{x})^{\top}f(\hat{\mathbf{x}})}{\lVert f(\mathbf{x})\rVert\,\lVert f(\hat{\mathbf{x}})\rVert},
+\label{eq:sem_feat}
+\end{equation}
+with $f$ the pooled features of a frozen ImageNet ResNet-50. The final weights are $\lambda_p=0.03$, $\lambda_s=3\times10^{-5}$ on CIFAR-10, and $\lambda_p=0.03$, $\lambda_s=0$ on DIV2K, the setting selected by the tuning of Section~\ref{sec:impl}. A secondary DIV2K run with $\lambda_s=0.01$ is also reported. The MSE term is kept because purely perceptual losses are known to produce texture artifacts and an unstable color and brightness, and the pixel anchor prevents this.
+
+\textbf{Referee independence.} A network that appears in the loss must never be the judge, otherwise C would win by construction. Evaluation therefore uses networks absent from every loss: a MobileNetV2~\cite{sandler2018mobilenetv2} classifier on CIFAR-10 (the loss uses a ResNet-18), and CLIP ViT-B/32~\cite{radford2021clip,cherti2023openclip} together with EfficientNet-B0~\cite{tan2019efficientnet} on Kodak and UVG (the loss uses a ResNet-50). LPIPS is the exception: it is both in the loss and a reported metric, so we read it as a perceptual-fidelity measure whose improvement by C is expected, and we rely on the independent referees for semantic claims.
+
+\subsection{Temporal extension for video}
+\label{sec:system:temporal}
+
+Frame-by-frame transmission spends $k$ symbols per frame whatever the motion. We reuse the trained encoder and decoder of B or C unchanged (no retraining), and exploit temporal redundancy in the latent domain (Fig.~\ref{fig:temporal}). Each clip, with frames indexed $t=0,\dots,T-1$, is split into groups of $N$ frames; frame $t$ is a keyframe if $t \bmod N=0$ and a P-frame otherwise. Let $\mathbf{z}_t=\mathrm{norm}(E(\mathbf{x}_t))$ be the power-normalized latent of frame $t$ (Eq.~\eqref{eq:power}) and let $\mathbf{w}_t$ have i.i.d.\ standard normal entries, one per real latent value, with $\sigma=1/\sqrt{2\,\mathrm{SNR}}$, so that $\sigma\mathbf{w}_t$ is the channel noise of Eq.~\eqref{eq:awgn}. The receiver keeps a state $\hat{\mathbf{y}}_t$ that is fed to the decoder, $\hat{\mathbf{x}}_t=D(\hat{\mathbf{y}}_t)$, and the transmitter keeps a copy $\mathbf{s}_t$ of what it believes the receiver holds.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{F0_temporal}
+\caption{Temporal coding of latents. A keyframe sends the full latent ($k$ symbols). A P-frame sends only the $p\,B$ latent blocks (here $4\times4$ positions, all channels) with the largest residual energy, rescaled to unit power, plus side information that locates them. The receiver adds the noisy update to its state; the transmitter tracks the clean state, with no feedback.}
+\label{fig:temporal}
+\end{figure*}
+
+\emph{Keyframe.} The full latent is sent, $\hat{\mathbf{y}}_t=\mathbf{z}_t+\sigma\mathbf{w}_t$ with $\mathbf{s}_t=\mathbf{z}_t$, at a cost of $k$ symbols.
+
+\emph{P-frame.} The residual is $\mathbf{d}_t=\mathbf{z}_t-\mathbf{s}_{t-1}$. The latent is cut into $B$ blocks of $4\times4$ latent positions across all $c$ channels. For $512\times288$ frames and $c=8$ this gives $B=576$ blocks of $4\cdot4\cdot8/2=64$ complex symbols, each covering a $16\times16$ pixel macroblock. With $e_b=\lVert\mathbf{d}_t^{(b)}\rVert_2^2$ the energy of block $b$, the transmitter keeps the $n_{\mathrm{sel}}=\mathrm{round}(pB)$ blocks of largest energy,
+\begin{equation}
+\mathcal{S}_t=\operatorname*{arg\,top}_{n_{\mathrm{sel}}}\,\{e_b\}_{b=1}^{B},
+\label{eq:select}
+\end{equation}
+which minimizes the residual energy left unsent for a given number of blocks. Let $\mathbf{M}_t$ be the $0/1$ mask of $\mathcal{S}_t$ in latent space, $\mathbf{d}^{\mathrm{sel}}_t=\mathbf{M}_t\odot\mathbf{d}_t$, and $k_t=64\,n_{\mathrm{sel}}$ the number of complex symbols sent. The gain
+\begin{equation}
+g_t=\frac{\sqrt{k_t}}{\lVert\mathbf{d}^{\mathrm{sel}}_t\rVert_2}
+\label{eq:gain}
+\end{equation}
+gives the sent symbols $g_t\mathbf{d}^{\mathrm{sel}}_t$ an average power of exactly $1$, as for every other system. The receiver and transmitter states then evolve as
+\begin{align}
+\hat{\mathbf{y}}_t&=\hat{\mathbf{y}}_{t-1}+\mathbf{M}_t\odot\frac{g_t\mathbf{d}_t+\sigma\mathbf{w}_t}{g_t},
+\label{eq:temporal_rx}\\
+\mathbf{s}_t&=\mathbf{s}_{t-1}+\mathbf{d}^{\mathrm{sel}}_t .
+\label{eq:temporal_tx}
+\end{align}
+The transmitter state is clean: there is no feedback, so it cannot see the noise the receiver accumulated. If $\mathcal{S}_t=\emptyset$ nothing is sent and $\hat{\mathbf{y}}_t=\hat{\mathbf{y}}_{t-1}$.
+
+\emph{Side information.} The receiver must know $\mathcal{S}_t$ and $g_t$. The positions are sent as a bitmap or as a list of indices, whichever is shorter, and the gain on $32$ bits:
+\begin{equation}
+b_{\mathrm{side}}=\min\big(B,\ n_{\mathrm{sel}}\lceil\log_2 B\rceil\big)+32 .
+\label{eq:side}
+\end{equation}
+These bits are assumed received without error and are charged at the Shannon rate, $k_{\mathrm{side}}=\lceil b_{\mathrm{side}}/\log_2(1+\mathrm{SNR})\rceil$ symbols, the same idealization as A-ideal (it favors the temporal scheme slightly but keeps the cost of locating the update visible). The rate of a clip is the mean number of symbols per frame, side information included,
+\begin{equation}
+R=\frac{1}{T}\sum_{t=0}^{T-1}r_t,\quad
+r_t=\begin{cases}k, & t\bmod N=0,\\[2pt]
+k_t+k_{\mathrm{side}}, & \text{otherwise.}\end{cases}
+\label{eq:rate}
+\end{equation}
+
+Two consequences follow. First, after division by $g_t$ the noise on an update has standard deviation $\sigma/g_t$: a small residual is sent with a large gain, so its absolute error is small, but every update still adds noise to the state. Second, without feedback the receiver noise of successive updates accumulates in $\hat{\mathbf{y}}_t$ until the next keyframe, which bounds the useful group length $N$. Setting $N=1$ makes every frame a keyframe and recovers exactly frame-by-frame transmission, a property used to check the implementation.
+
+\subsection{Metrics}
+\label{sec:system:metrics}
+
+Quality is measured at the levels of Weaver~\cite{weaver1949}. At the technical level, the PSNR of an image is $10\log_{10}(1/\mathrm{MSE})$ (pixels in $[0,1]$), computed per image and then averaged,
+\begin{equation}
+\mathrm{PSNR}(\mathbf{x},\hat{\mathbf{x}})=10\log_{10}\frac{1}{\mathrm{MSE}(\mathbf{x},\hat{\mathbf{x}})},
+\label{eq:psnr}
+\end{equation}
+together with the structural measures SSIM~\cite{wang2004ssim} (CIFAR-10) and MS-SSIM~\cite{wang2003msssim} (Kodak, UVG). At the semantic level we use LPIPS (VGG, lower is better), the CLIP cosine similarity between the embeddings of $\mathbf{x}$ and $\hat{\mathbf{x}}$, and the top-1 agreement, the percentage of images for which an independent classifier gives the same class to $\hat{\mathbf{x}}$ as to $\mathbf{x}$ (MobileNetV2 on CIFAR-10, EfficientNet-B0 on Kodak and UVG). Agreement is used rather than accuracy on Kodak and UVG, which have no labels, and it also measures what the channel destroyed rather than the classifier's own errors. For video we add the flicker measure tPSNR, the PSNR between the temporal differences of the reconstruction and of the source,
+\begin{equation}
+\mathrm{tPSNR}_t=10\log_{10}\frac{1}{\mathrm{MSE}\big((\hat{\mathbf{x}}_t-\hat{\mathbf{x}}_{t-1}),(\mathbf{x}_t-\mathbf{x}_{t-1})\big)},
+\label{eq:tpsnr}
+\end{equation}
+defined for the second frame of a clip onward, capped at $100$~dB. A reconstruction whose errors change from frame to frame scores low, but a frozen output has no flicker, so tPSNR is always read together with PSNR.

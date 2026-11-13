@@ -1,0 +1,40 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{cite}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\graphicspath{{figures/}}
+
+\begin{document}
+
+\title{Learned Semantic Communication for Image and Video Transmission: Deep Joint Source-Channel Coding versus Separated Schemes}
+
+\author{\IEEEauthorblockN{Yasmine Chaari}
+\IEEEauthorblockA{INSAT, Tunis, Tunisia}
+% TODO: other group members
+}
+
+\maketitle
+
+\begin{abstract}
+Separated source and channel coding fails abruptly when the channel falls below the SNR it was designed for, and a pixel-wise error does not capture whether a reconstruction keeps its meaning. We compare three systems under the same budget of $k$ complex symbols and the same seeded AWGN: a separated scheme (JPEG, 5G NR LDPC, QAM), in an implementable and an ideal form, a deep joint source-channel code trained with MSE, and the same network trained with a perceptual and semantic loss. They are evaluated on CIFAR-10, on Kodak after training on DIV2K, and on UVG video, with LPIPS and with referees that appear in no training loss (an independent classifier, EfficientNet-B0 and CLIP). A temporal extension with keyframes and block updates is added for video without retraining. The implementable separated scheme loses every Kodak image below 1.5~dB, while the learned codes degrade gradually, and the semantic loss raises the agreement of an independent classifier by 12.8 points at 0~dB on CIFAR-10 at a cost of 1.3~dB of PSNR at high SNR. The comparison is less favourable against ideal separated coding, which is above the MSE-trained code in PSNR from about $-3$~dB, by 6.8~dB at 25~dB. The temporal extension saves 21 to 56\% of the rate at the quality of the quarter-rate frame-by-frame code, but not at half-rate quality at low SNR, and it does not help the semantic model.
+\end{abstract}
+
+\begin{IEEEkeywords}
+semantic communication, deep joint source-channel coding, cliff effect, perceptual loss, wireless video transmission
+\end{IEEEkeywords}
+
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/system_model}
+\input{sections/implementation}
+\input{sections/results}
+\input{sections/conclusion}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references,refs_method}
+
+\end{document}
