@@ -1,0 +1,11 @@
+torch
+torchvision
+gradio>=6
+matplotlib
+numpy
+pillow
+lpips
+open_clip_torch
+pytorch_msssim
+sionna-no-rt==2.2.0
+py7zr

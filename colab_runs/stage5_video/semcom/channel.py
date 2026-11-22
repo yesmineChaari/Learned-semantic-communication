@@ -52,7 +52,7 @@ def awgn(z: torch.Tensor, snr_db) -> torch.Tensor:
 
 
 def rayleigh(z: torch.Tensor, snr_db) -> torch.Tensor:
-    """Slow Rayleigh fading (EXTENSION, not needed for the socle).
+    """Slow Rayleigh fading (extension, not used for the reported results).
 
     One complex gain h ~ CN(0, 1) per image (the whole image sees the same fade).
     y = h * x + n. The receiver knows h perfectly and divides by it (equalization).

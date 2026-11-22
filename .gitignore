@@ -13,12 +13,6 @@ __pycache__/
 *.zip
 /stage*_results/**/data/
 
-# LaTeX build files of the article
-article/*.aux
-article/*.log
-article/*.bbl
-article/*.blg
-article/*.out
-article/*.fls
-article/*.fdb_latexmk
-article/*.synctex.gz
+# exception: the two small trained models (B and C, 1.7 MB each) used by the live demo
+!/demo/models/runs/
+!/demo/models/runs/*/last.pt

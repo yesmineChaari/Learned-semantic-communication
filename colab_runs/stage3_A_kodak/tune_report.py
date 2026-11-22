@@ -1,5 +1,5 @@
 """
-Apply the pre-registered lambda tuning criterion to holdout sweeps (PROJECT_SPEC.md, section 16).
+Apply the pre-registered lambda tuning criterion to holdout sweeps.
 
 Input: one or more CSVs written by eval_sweep.py with --split holdout (never the test set).
 A system C run passes if its PSNR is at most --max_drop dB below the reference B run at EVERY
